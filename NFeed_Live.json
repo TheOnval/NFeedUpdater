@@ -140,13 +140,6 @@
     "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004115"
   },
   {
-    "titolo": "Investigation of disease-relevant lysine acetylation sites in α-synuclein enabled by non-canonical amino acid mutagenesis",
-    "data": "Fri, 27 Nov 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "ejpetersson@sas.upenn.edu (Zongtao Lin)",
-    "link": "https://elifesciences.org/articles/109043"
-  },
-  {
     "titolo": "Direct lineage conversion of postnatal mouse cortical astrocytes to oligodendrocyte lineage cells",
     "data": "Fri, 27 Nov 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -154,11 +147,11 @@
     "link": "https://elifesciences.org/articles/98632"
   },
   {
-    "titolo": "Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat",
-    "data": "Thu, 26 Nov 2026 00:00:00 +0000",
+    "titolo": "Investigation of disease-relevant lysine acetylation sites in α-synuclein enabled by non-canonical amino acid mutagenesis",
+    "data": "Fri, 27 Nov 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "redish@umn.edu (Olivia L Calvin)",
-    "link": "https://elifesciences.org/articles/111762"
+    "autore": "ejpetersson@sas.upenn.edu (Zongtao Lin)",
+    "link": "https://elifesciences.org/articles/109043"
   },
   {
     "titolo": "SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection",
@@ -175,18 +168,11 @@
     "link": "https://elifesciences.org/articles/105580"
   },
   {
-    "titolo": "Correction: Tissue-specific <i>O</i>-GlcNAcylation profiling identifies substrates in translational machinery in <i>Drosophila</i> mushroom body contributing to olfactory learning",
-    "data": "Wed, 25 Nov 2026 00:00:00 +0000",
+    "titolo": "Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat",
+    "data": "Thu, 26 Nov 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "Anonimo",
-    "link": "https://elifesciences.org/articles/113814"
-  },
-  {
-    "titolo": "Yoda molecules agonize PIEZO2",
-    "data": "Wed, 25 Nov 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "luoy@westernu.edu (Yun Lyna Luo)",
-    "link": "https://elifesciences.org/articles/111912"
+    "autore": "redish@umn.edu (Olivia L Calvin)",
+    "link": "https://elifesciences.org/articles/111762"
   },
   {
     "titolo": "Male chickadees with better spatial cognition sire more extra-pair young",
@@ -196,11 +182,18 @@
     "link": "https://elifesciences.org/articles/110905"
   },
   {
-    "titolo": "Krüppel regulates cell cycle exit and limits adult neurogenesis of mushroom body neural progenitors in <i>Drosophila</i>",
-    "data": "Tue, 24 Nov 2026 00:00:00 +0000",
+    "titolo": "Yoda molecules agonize PIEZO2",
+    "data": "Wed, 25 Nov 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "yKimata@shanghaitech.edu.cn (Yuu Kimata)",
-    "link": "https://elifesciences.org/articles/106732"
+    "autore": "luoy@westernu.edu (Yun Lyna Luo)",
+    "link": "https://elifesciences.org/articles/111912"
+  },
+  {
+    "titolo": "Correction: Tissue-specific <i>O</i>-GlcNAcylation profiling identifies substrates in translational machinery in <i>Drosophila</i> mushroom body contributing to olfactory learning",
+    "data": "Wed, 25 Nov 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "Anonimo",
+    "link": "https://elifesciences.org/articles/113814"
   },
   {
     "titolo": "Developmental bias explains the evolutionary trend towards simple leaf shapes",
@@ -208,6 +201,13 @@
     "fonte": "eLife: latest articles",
     "autore": "ard.louis@physics.ox.ac.uk (Samuel HA von der Dunk)",
     "link": "https://elifesciences.org/articles/110692"
+  },
+  {
+    "titolo": "Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins",
+    "data": "Tue, 24 Nov 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "c.t.schafer@vu.nl (Thomas D Lamme)",
+    "link": "https://elifesciences.org/articles/111190"
   },
   {
     "titolo": "Skin conditions and symptoms  -- EMBASE via embase.com",
@@ -278,6 +278,76 @@
     "fonte": "PubMed Search Strategies",
     "autore": "Cindy Schmidt, M.D., M.L.S. (noreply@blogger.com)",
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
+  },
+  {
+    "titolo": "Whether untrained networks beat trained ones at V1 depends on a normalisation convention: evidence from two fMRI datasets",
+    "data": "2026-11-11T14:18:23Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Nils Leutenegger",
+    "link": "https://arxiv.org/abs/2611.15533v2"
+  },
+  {
+    "titolo": "Same behavior, different mechanism: what finite experiments can certify about how a network computes",
+    "data": "2026-11-05T18:55:31Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Haoming Peng",
+    "link": "https://arxiv.org/abs/2611.08469v2"
+  },
+  {
+    "titolo": "Decoupling the clocks of learning and computing in spiking neural networks",
+    "data": "2026-11-25T13:45:07Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Panayiota Poirazi",
+    "link": "https://arxiv.org/abs/2611.34381v1"
+  },
+  {
+    "titolo": "Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia",
+    "data": "2026-11-25T10:59:58Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Nizhuan Wang",
+    "link": "https://arxiv.org/abs/2611.34169v1"
+  },
+  {
+    "titolo": "Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction",
+    "data": "2026-11-09T15:48:02Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Elia Formisano",
+    "link": "https://arxiv.org/abs/2611.12603v2"
+  },
+  {
+    "titolo": "Goxpyriment: A Go Framework for Behavioral and Cognitive Experiments",
+    "data": "2026-04-16T17:21:25Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Marie-France Fourcade",
+    "link": "https://arxiv.org/abs/2604.15245v2"
+  },
+  {
+    "titolo": "EEG-World: Context-Conditioned Dynamics of the Watching Brain",
+    "data": "2026-11-24T15:40:38Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Quanying Liu",
+    "link": "https://arxiv.org/abs/2611.32825v2"
+  },
+  {
+    "titolo": "Learning from Natural Images Untangles Number Sense",
+    "data": "2026-11-25T01:41:10Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Jaeson Jang",
+    "link": "https://arxiv.org/abs/2611.33615v1"
+  },
+  {
+    "titolo": "Differential coupling drives Turing pattern formation in neural fields: a mechanism for Parkinson's disease and deep brain stimulation",
+    "data": "2026-11-25T01:19:42Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Anmin Zheng",
+    "link": "https://arxiv.org/abs/2611.33602v1"
+  },
+  {
+    "titolo": "Large-scale factor analysis shows machine intelligence is only partially interpretable",
+    "data": "2026-09-29T02:10:21Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Faeyza Rishad Ardi",
+    "link": "https://arxiv.org/abs/2609.36515v2"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
@@ -371,6 +441,34 @@
     "link": "https://arxiv.org/abs/1803.06969v2"
   },
   {
+    "titolo": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+    "data": "Sat, 28 Nov 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+  },
+  {
+    "titolo": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+    "data": "Sat, 28 Nov 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+  },
+  {
+    "titolo": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+    "data": "Fri, 27 Nov 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+  },
+  {
+    "titolo": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+    "data": "Fri, 27 Nov 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168893"
+  },
+  {
     "titolo": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
     "data": "Fri, 27 Nov 2026 12:00:00 +0000",
     "fonte": "UN News - Global perspective Human stories",
@@ -411,34 +509,6 @@
     "fonte": "UN News - Global perspective Human stories",
     "autore": "Anonimo",
     "link": "https://news.un.org/feed/view/en/story/2026/11/1168879"
-  },
-  {
-    "titolo": "Governments and experts gather in Nairobi to tackle the global housing crisis",
-    "data": "Wed, 25 Nov 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168873"
-  },
-  {
-    "titolo": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-    "data": "Wed, 25 Nov 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168875"
-  },
-  {
-    "titolo": "Gisèle Pelicot’s son: ‘Not being violent is the bare minimum’",
-    "data": "Wed, 25 Nov 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168876"
-  },
-  {
-    "titolo": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-    "data": "Wed, 25 Nov 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/11/1168874"
   },
   {
     "titolo": "Reimagining Food Innovation",
@@ -509,76 +579,6 @@
     "fonte": "Project Syndicate",
     "autore": "Carla Norrlöf",
     "link": "https://www.project-syndicate.org/commentary/nvidia-scandal-who-controls-americas-ai-chokepoint-by-carla-norrlof-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
-  },
-  {
-    "titolo": "Equitable Growth’s “Econ 101” convening on Capitol Hill busts debt myths and charts a path ahead for the incoming 120th U.S. Congress",
-    "data": "Tue, 24 Nov 2026 17:15:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Christopher Bangert-Drowns",
-    "link": "https://equitablegrowth.org/equitable-growths-econ-101-convening-on-capitol-hill-busts-debt-myths-and-charts-a-path-ahead-for-the-incoming-120th-u-s-congress/"
-  },
-  {
-    "titolo": "Request for Proposals: Research grants for early career scholars",
-    "data": "Mon, 23 Nov 2026 14:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Equitable Growth",
-    "link": "https://equitablegrowth.org/research-paper/request-for-proposals-research-grants-for-early-career-scholars-3/"
-  },
-  {
-    "titolo": "Five policy planks to prepare U.S. workers for dislocation caused by artificial intelligence",
-    "data": "Mon, 23 Nov 2026 10:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Jacob Leibenluft, Gene Sperling",
-    "link": "https://equitablegrowth.org/research-paper/five-policy-planks-to-prepare-u-s-workers-for-dislocation-caused-by-artificial-intelligence/"
-  },
-  {
-    "titolo": "Reimagining and rebuilding the federal government: the role of social scientists in evidence-backed U.S. policymaking",
-    "data": "Fri, 20 Nov 2026 16:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Chris Clayton, Korin Davis",
-    "link": "https://equitablegrowth.org/reimagining-and-rebuilding-the-federal-government-the-role-of-social-scientists-in-evidence-backed-u-s-policymaking/"
-  },
-  {
-    "titolo": "AI-related inputs drove U.S. businesses’ import growth in 2025",
-    "data": "Wed, 18 Nov 2026 14:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Christopher Bangert-Drowns",
-    "link": "https://equitablegrowth.org/ai-related-inputs-drove-u-s-businesses-import-growth-in-2025/"
-  },
-  {
-    "titolo": "An economic statistical agenda for the next presidential administration and U.S. Congress",
-    "data": "Tue, 17 Nov 2026 14:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Austin Clemens",
-    "link": "https://equitablegrowth.org/research-paper/an-economic-statistical-agenda-for-the-next-presidential-administration-and-u-s-congress/"
-  },
-  {
-    "titolo": "An end to summer tariff peace threatens U.S. economic growth",
-    "data": "Fri, 30 Oct 2026 13:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Christopher Bangert-Drowns",
-    "link": "https://equitablegrowth.org/an-end-to-summer-tariff-peace-threatens-u-s-economic-growth/"
-  },
-  {
-    "titolo": "Assessing proposed legislation to expand Unemployment Insurance to protect U.S. workers amid AI-related disruptions",
-    "data": "Fri, 23 Oct 2026 14:25:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Megan Rivera, Alexander Hertel-Fernandez",
-    "link": "https://equitablegrowth.org/assessing-proposed-legislation-to-expand-unemployment-insurance-to-protect-u-s-workers-amid-ai-related-disruptions/"
-  },
-  {
-    "titolo": "A snapshot of the argument at the heart of the federal budget debate",
-    "data": "Tue, 20 Oct 2026 16:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Equitable Growth",
-    "link": "https://equitablegrowth.org/a-snapshot-of-the-argument-at-the-heart-of-the-federal-budget-debate/"
-  },
-  {
-    "titolo": "The deeper argument at the heart of the federal budget debate",
-    "data": "Mon, 05 Oct 2026 15:00:00 +0000",
-    "fonte": "Equitable Growth",
-    "autore": "Michael Linden",
-    "link": "https://equitablegrowth.org/research-paper/the-deeper-argument-at-the-heart-of-the-federal-budget-debate/"
   },
   {
     "titolo": "Climate Change and the Environment",
@@ -861,6 +861,34 @@
     "link": "https://theconversation.com/how-did-the-cop31-climate-agreement-fall-apart-and-what-happens-now-296994"
   },
   {
+    "titolo": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+    "data": "2026-11-28T12:27:00Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275"
+  },
+  {
+    "titolo": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
+    "data": "2026-11-28T10:37:24Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265"
+  },
+  {
+    "titolo": "Who is Jess Wilson, Victoria’s new premier?",
+    "data": "2026-11-28T08:53:59Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Phoebe Hayman, PhD Candidate and Casual Academic in Politics, La Trobe University",
+    "link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287"
+  },
+  {
+    "titolo": "Victoria state election: results at a glance",
+    "data": "2026-11-28T07:37:00Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Digital Storytelling Team, The Conversation",
+    "link": "https://theconversation.com/victoria-state-election-results-at-a-glance-296509"
+  },
+  {
     "titolo": "From Beau Lamarre-Condon to Erin Patterson: the domestic and family violence we don’t name",
     "data": "2026-11-27T05:53:23Z",
     "fonte": "Politics + Society – The Conversation",
@@ -903,32 +931,32 @@
     "link": "https://theconversation.com/coalition-set-for-a-big-win-in-victorian-election-as-one-nation-fades-in-final-polls-297630"
   },
   {
-    "titolo": "Can the International Criminal Court survive Trump’s attacks – and hold world leaders to account?",
-    "data": "2026-11-26T11:10:07Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Justin Bergman, International Affairs Editor, The Conversation",
-    "link": "https://theconversation.com/can-the-international-criminal-court-survive-trumps-attacks-and-hold-world-leaders-to-account-297530"
-  },
-  {
-    "titolo": "Grattan on Friday: Labor’s political capital is in deficit. Now it has to find ways to replenish it",
-    "data": "2026-11-26T07:23:14Z",
-    "fonte": "Politics + Society – The Conversation",
+    "titolo": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+    "data": "2026-11-28T12:27:00Z",
+    "fonte": "Home – The Conversation",
     "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
-    "link": "https://theconversation.com/grattan-on-friday-labors-political-capital-is-in-deficit-now-it-has-to-find-ways-to-replenish-it-297521"
+    "link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275"
   },
   {
-    "titolo": "The good, the bad and the biased: the media’s mixed report card on the Victorian election",
-    "data": "2026-11-26T04:52:00Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Denis Muller, Senior Research Fellow, Centre for Advancing Journalism and Information Integrity, The University of Melbourne",
-    "link": "https://theconversation.com/the-good-the-bad-and-the-biased-the-medias-mixed-report-card-on-the-victorian-election-297285"
+    "titolo": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
+    "data": "2026-11-28T10:37:24Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265"
   },
   {
-    "titolo": "View from The Hill: Liberal senator’s defection to One Nation a major blow to Angus Taylor",
-    "data": "2026-11-26T00:55:51Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
-    "link": "https://theconversation.com/view-from-the-hill-liberal-senators-defection-to-one-nation-a-major-blow-to-angus-taylor-295661"
+    "titolo": "Who is Jess Wilson, Victoria’s new premier?",
+    "data": "2026-11-28T08:53:59Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Phoebe Hayman, PhD Candidate and Casual Academic in Politics, La Trobe University",
+    "link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287"
+  },
+  {
+    "titolo": "Victoria state election: results at a glance",
+    "data": "2026-11-28T07:37:00Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Digital Storytelling Team, The Conversation",
+    "link": "https://theconversation.com/victoria-state-election-results-at-a-glance-296509"
   },
   {
     "titolo": "From Beau Lamarre-Condon to Erin Patterson: the domestic and family violence we don’t name",
@@ -973,32 +1001,11 @@
     "link": "https://theconversation.com/nz-election-final-right-needs-opportunity-to-govern-uncharted-political-waters-ahead-297127"
   },
   {
-    "titolo": "Melbourne’s safe injecting room is one of the world’s busiest. The Liberals have vowed to close it",
-    "data": "2026-11-27T01:25:41Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Sarah Larney, Professor and Co-Head, Alcohol and Other Drugs Working Group, Burnet Institute",
-    "link": "https://theconversation.com/melbournes-safe-injecting-room-is-one-of-the-worlds-busiest-the-liberals-have-vowed-to-close-it-297506"
-  },
-  {
-    "titolo": "Soft plastic recycling in Australia is struggling. How do we fix it?",
-    "data": "2026-11-27T01:24:52Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Flavio Menezes, Professor of Economics, Director of the Australian Institute for Business and Economics, The University of Queensland",
-    "link": "https://theconversation.com/soft-plastic-recycling-in-australia-is-struggling-how-do-we-fix-it-297148"
-  },
-  {
-    "titolo": "Russia wants to build a new security framework to end the war. This is why it won’t work",
-    "data": "2026-11-27T01:19:26Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Dilnoza Ubaydullaeva, Lecturer - National Security College, Australian National University",
-    "link": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813"
-  },
-  {
-    "titolo": "The Coconut Children is a tender coming-of-age story about taking root between two worlds",
-    "data": "2026-11-27T00:28:38Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Lillian Shaddick, Lecturer in Theatre and Performance Studies, University of Sydney",
-    "link": "https://theconversation.com/the-coconut-children-is-a-tender-coming-of-age-story-about-taking-root-between-two-worlds-297659"
+    "titolo": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
+    "data": "2026-11-28T10:44:20Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Eloise Marais, Professor of Atmospheric Chemistry and Air Quality, UCL",
+    "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767"
   },
   {
     "titolo": "Poundland: the collapse of a high street chain can mean major economic fallout",
@@ -1062,13 +1069,6 @@
     "fonte": "The Conversation – Articles (UK)",
     "autore": "Teresa Schneider, Senior Research Associate, School of Social Work, Lucerne University of Applied Sciences and Arts",
     "link": "https://theconversation.com/weve-documented-almost-1-000-years-lost-to-wrongful-convictions-across-europe-and-were-still-counting-294759"
-  },
-  {
-    "titolo": "How to recognise when video gaming becomes an addiction",
-    "data": "2026-11-27T10:42:46Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Mark Griffiths, Distinguished Emeritus Professor of Behavioural Addiction, Nottingham Trent University",
-    "link": "https://theconversation.com/how-to-recognise-when-video-gaming-becomes-an-addiction-297203"
   },
   {
     "titolo": "Dreaming of better sleep? Personalised mathematical modelling may help turn that dream into reality",
@@ -1141,6 +1141,13 @@
     "link": "https://theconversation.com/why-ai-enabled-scientific-research-is-a-double-edged-sword-295916"
   },
   {
+    "titolo": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
+    "data": "2026-11-28T10:44:20Z",
+    "fonte": "Environment – The Conversation",
+    "autore": "Eloise Marais, Professor of Atmospheric Chemistry and Air Quality, UCL",
+    "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767"
+  },
+  {
     "titolo": "Plant-based ‘tuna’ or pea crisps? Focus groups suggest new recipes for local, sustainable protein alternatives",
     "data": "2026-11-27T16:21:02Z",
     "fonte": "Environment – The Conversation",
@@ -1202,13 +1209,6 @@
     "fonte": "Environment – The Conversation",
     "autore": "Karolina Krupska, PhD Candidate, Environmental Science and Water Quality, University of Reading",
     "link": "https://theconversation.com/swimming-spots-wont-get-official-bathing-water-status-if-theyre-tricky-to-clean-under-englands-new-rules-295821"
-  },
-  {
-    "titolo": "The curious history of the huntaway, New Zealand’s unusually loud sheepdog",
-    "data": "2026-11-23T17:29:43Z",
-    "fonte": "Environment – The Conversation",
-    "autore": "Gareth Enticott, Professor of Human Geography, Cardiff University; University of Waikato",
-    "link": "https://theconversation.com/the-curious-history-of-the-huntaway-new-zealands-unusually-loud-sheepdog-296876"
   },
   {
     "titolo": "Ancient Cahokia was transformed amid droughts and flooding – climate change is reshaping modern communities in similar ways",
@@ -1351,6 +1351,41 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
+    "titolo": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+    "data": "2026-11-28T12:27:00Z",
+    "fonte": "English – The Conversation",
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275"
+  },
+  {
+    "titolo": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
+    "data": "2026-11-28T10:44:20Z",
+    "fonte": "English – The Conversation",
+    "autore": "Eloise Marais, Professor of Atmospheric Chemistry and Air Quality, UCL",
+    "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767"
+  },
+  {
+    "titolo": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
+    "data": "2026-11-28T10:37:24Z",
+    "fonte": "English – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265"
+  },
+  {
+    "titolo": "Who is Jess Wilson, Victoria’s new premier?",
+    "data": "2026-11-28T08:53:59Z",
+    "fonte": "English – The Conversation",
+    "autore": "Phoebe Hayman, PhD Candidate and Casual Academic in Politics, La Trobe University",
+    "link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287"
+  },
+  {
+    "titolo": "Victoria state election: results at a glance",
+    "data": "2026-11-28T07:37:00Z",
+    "fonte": "English – The Conversation",
+    "autore": "Digital Storytelling Team, The Conversation",
+    "link": "https://theconversation.com/victoria-state-election-results-at-a-glance-296509"
+  },
+  {
     "titolo": "Poundland: the collapse of a high street chain can mean major economic fallout",
     "data": "2026-11-27T18:02:50Z",
     "fonte": "English – The Conversation",
@@ -1384,41 +1419,6 @@
     "fonte": "English – The Conversation",
     "autore": "Josh Sharman, PhD Candidate, Public Trust in Healthcare, London South Bank University",
     "link": "https://theconversation.com/should-you-correct-a-friends-health-myth-ask-yourself-this-question-first-296630"
-  },
-  {
-    "titolo": "Once logging stops, recovery of Vietnam’s tropical forests isn’t guaranteed",
-    "data": "2026-11-27T14:25:28Z",
-    "fonte": "English – The Conversation",
-    "autore": "Amy Bennett, Research Fellow in the School of Earth and Environment, University of Leeds",
-    "link": "https://theconversation.com/once-logging-stops-recovery-of-vietnams-tropical-forests-isnt-guaranteed-294965"
-  },
-  {
-    "titolo": "Lebanon facing uncertain future as UN peacekeepers prepare to depart",
-    "data": "2026-11-27T14:24:10Z",
-    "fonte": "English – The Conversation",
-    "autore": "Ray Murphy, Emeritus Professor at the Irish Centre for Human Rights, University of Galway",
-    "link": "https://theconversation.com/lebanon-facing-uncertain-future-as-un-peacekeepers-prepare-to-depart-297693"
-  },
-  {
-    "titolo": "England and Wales are in a winter drought – which could make next summer even drier",
-    "data": "2026-11-27T11:03:23Z",
-    "fonte": "English – The Conversation",
-    "autore": "Justin Sheffield, Professor of Hydrology and Remote Sensing, University of Southampton",
-    "link": "https://theconversation.com/england-and-wales-are-in-a-winter-drought-which-could-make-next-summer-even-drier-290074"
-  },
-  {
-    "titolo": "We’ve documented almost 1,000 years lost to wrongful convictions across Europe – and we’re still counting",
-    "data": "2026-11-27T10:43:39Z",
-    "fonte": "English – The Conversation",
-    "autore": "Teresa Schneider, Senior Research Associate, School of Social Work, Lucerne University of Applied Sciences and Arts",
-    "link": "https://theconversation.com/weve-documented-almost-1-000-years-lost-to-wrongful-convictions-across-europe-and-were-still-counting-294759"
-  },
-  {
-    "titolo": "How to recognise when video gaming becomes an addiction",
-    "data": "2026-11-27T10:42:46Z",
-    "fonte": "English – The Conversation",
-    "autore": "Mark Griffiths, Distinguished Emeritus Professor of Behavioural Addiction, Nottingham Trent University",
-    "link": "https://theconversation.com/how-to-recognise-when-video-gaming-becomes-an-addiction-297203"
   },
   {
     "titolo": "Le journalisme scientifique est-il en train de mourir ? Ce qu’enseigne le « krach » de 1986",
