@@ -280,74 +280,74 @@
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
   },
   {
-    "titolo": "Whether untrained networks beat trained ones at V1 depends on a normalisation convention: evidence from two fMRI datasets",
-    "data": "2026-11-11T14:18:23Z",
+    "titolo": "FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity",
+    "data": "2026-08-07T16:37:30Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Nils Leutenegger",
-    "link": "https://arxiv.org/abs/2611.15533v2"
+    "autore": "Jagath C. Rajapakse",
+    "link": "https://arxiv.org/abs/2608.07393v2"
   },
   {
-    "titolo": "Same behavior, different mechanism: what finite experiments can certify about how a network computes",
-    "data": "2026-11-05T18:55:31Z",
+    "titolo": "Foundation models for discovering robust biomarkers of neurological disorders from dynamic functional connectivity",
+    "data": "2026-04-23T19:18:41Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Haoming Peng",
-    "link": "https://arxiv.org/abs/2611.08469v2"
+    "autore": "Jagath C. Rajapakse",
+    "link": "https://arxiv.org/abs/2604.22018v2"
   },
   {
-    "titolo": "Decoupling the clocks of learning and computing in spiking neural networks",
-    "data": "2026-11-25T13:45:07Z",
+    "titolo": "Topological Origin of the Diversity of Timescales in Recurrent Neural Circuits",
+    "data": "2026-03-04T15:02:03Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Panayiota Poirazi",
-    "link": "https://arxiv.org/abs/2611.34381v1"
+    "autore": "Samir Suweis",
+    "link": "https://arxiv.org/abs/2603.04149v2"
   },
   {
-    "titolo": "Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia",
-    "data": "2026-11-25T10:59:58Z",
+    "titolo": "Crouching Task, Hidden State: Why Condition Decoding Does Not Establish State Decoding",
+    "data": "2026-11-27T10:58:18Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Nizhuan Wang",
-    "link": "https://arxiv.org/abs/2611.34169v1"
+    "autore": "Tomer Fekete",
+    "link": "https://arxiv.org/abs/2611.37250v1"
   },
   {
-    "titolo": "Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction",
-    "data": "2026-11-09T15:48:02Z",
+    "titolo": "An axiomatic theory of spatial and spatio-temporal receptive fields with associated predicted variabilities under geometric image transformations",
+    "data": "2026-11-27T08:47:52Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Elia Formisano",
-    "link": "https://arxiv.org/abs/2611.12603v2"
+    "autore": "Tony Lindeberg",
+    "link": "https://arxiv.org/abs/2611.37089v1"
   },
   {
-    "titolo": "Goxpyriment: A Go Framework for Behavioral and Cognitive Experiments",
-    "data": "2026-04-16T17:21:25Z",
+    "titolo": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+    "data": "2026-11-27T00:15:07Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Marie-France Fourcade",
-    "link": "https://arxiv.org/abs/2604.15245v2"
+    "autore": "Martin Schrimpf",
+    "link": "https://arxiv.org/abs/2611.36740v1"
   },
   {
-    "titolo": "EEG-World: Context-Conditioned Dynamics of the Watching Brain",
-    "data": "2026-11-24T15:40:38Z",
+    "titolo": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model",
+    "data": "2026-09-28T05:27:20Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Hongtu Zhu",
+    "link": "https://arxiv.org/abs/2609.34354v2"
+  },
+  {
+    "titolo": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+    "data": "2026-11-26T17:33:55Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
     "autore": "Quanying Liu",
-    "link": "https://arxiv.org/abs/2611.32825v2"
+    "link": "https://arxiv.org/abs/2611.36444v1"
   },
   {
-    "titolo": "Learning from Natural Images Untangles Number Sense",
-    "data": "2026-11-25T01:41:10Z",
+    "titolo": "Higher-order plasticity: from information to function",
+    "data": "2026-11-26T13:44:40Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Jaeson Jang",
-    "link": "https://arxiv.org/abs/2611.33615v1"
+    "autore": "Igor Branchi",
+    "link": "https://arxiv.org/abs/2611.36098v1"
   },
   {
-    "titolo": "Differential coupling drives Turing pattern formation in neural fields: a mechanism for Parkinson's disease and deep brain stimulation",
-    "data": "2026-11-25T01:19:42Z",
+    "titolo": "Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search",
+    "data": "2026-11-26T11:32:58Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Anmin Zheng",
-    "link": "https://arxiv.org/abs/2611.33602v1"
-  },
-  {
-    "titolo": "Large-scale factor analysis shows machine intelligence is only partially interpretable",
-    "data": "2026-09-29T02:10:21Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Faeyza Rishad Ardi",
-    "link": "https://arxiv.org/abs/2609.36515v2"
+    "autore": "B. Giros",
+    "link": "https://arxiv.org/abs/2611.35941v1"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
@@ -515,70 +515,70 @@
     "data": "Fri, 27 Nov 2026 16:13:16 GMT",
     "fonte": "Project Syndicate",
     "autore": "Andrea Borghini",
-    "link": "https://www1.project-syndicate.org/commentary/fixing-broken-food-system-requires-social-not-technological-innovation-by-andrea-borghini-et-al-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/fixing-broken-food-system-requires-social-not-technological-innovation-by-andrea-borghini-et-al-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Gun Buybacks Work, But Not the Way We Thought",
     "data": "Fri, 27 Nov 2026 15:55:17 GMT",
     "fonte": "Project Syndicate",
     "autore": "Aurora A. Ramírez-Álvarez",
-    "link": "https://www1.project-syndicate.org/commentary/gun-buybacks-can-reduce-nonlethal-firearm-injuries-mexico-city-by-aurora-a-ramirez-alvarez-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/gun-buybacks-can-reduce-nonlethal-firearm-injuries-mexico-city-by-aurora-a-ramirez-alvarez-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "The Future of the Global Disability Agenda",
     "data": "Fri, 27 Nov 2026 13:38:01 GMT",
     "fonte": "Project Syndicate",
     "autore": "Alberto Vásquez Encalada",
-    "link": "https://www1.project-syndicate.org/commentary/disability-inclusion-rights-in-the-un-must-go-beyond-mainstreaming-by-alberto-vasquez-encalada-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/disability-inclusion-rights-in-the-un-must-go-beyond-mainstreaming-by-alberto-vasquez-encalada-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Can the AI Mineral Rush Advance a Just Green Transition?",
     "data": "Fri, 27 Nov 2026 11:45:29 GMT",
     "fonte": "Project Syndicate",
     "autore": "Suneeta Kaimal",
-    "link": "https://www1.project-syndicate.org/commentary/ai-mineral-rush-can-advance-just-equitable-transition-by-suneeta-kaimal-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/ai-mineral-rush-can-advance-just-equitable-transition-by-suneeta-kaimal-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "The Evolving Terrain of the Global AI Transformation",
     "data": "Fri, 27 Nov 2026 08:53:14 GMT",
     "fonte": "Project Syndicate",
     "autore": "Michael Spence",
-    "link": "https://www1.project-syndicate.org/onpoint/what-explains-ai-missing-productivity-boom-by-michael-spence-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/onpoint/what-explains-ai-missing-productivity-boom-by-michael-spence-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "How Congress Can Give Americans What They Want",
     "data": "Thu, 26 Nov 2026 16:21:40 GMT",
     "fonte": "Project Syndicate",
     "autore": "Josh Waldman",
-    "link": "https://www1.project-syndicate.org/commentary/congress-can-and-must-reassert-its-authority-over-us-tariff-policy-and-war-by-josh-waldman-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/congress-can-and-must-reassert-its-authority-over-us-tariff-policy-and-war-by-josh-waldman-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "The Revolt Against Oligarchy",
     "data": "Thu, 26 Nov 2026 16:07:24 GMT",
     "fonte": "Project Syndicate",
     "autore": "Jayati Ghosh",
-    "link": "https://www1.project-syndicate.org/commentary/rise-of-oligarchy-fueling-global-backlash-youth-protests-by-jayati-ghosh-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/rise-of-oligarchy-fueling-global-backlash-youth-protests-by-jayati-ghosh-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Who Can Speak for Europe in Peace Talks with Russia?",
     "data": "Wed, 25 Nov 2026 16:36:11 GMT",
     "fonte": "Project Syndicate",
     "autore": "Yanis Varoufakis",
-    "link": "https://www1.project-syndicate.org/commentary/eu-cannot-select-envoy-for-peace-talks-with-russia-by-yanis-varoufakis-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/eu-cannot-select-envoy-for-peace-talks-with-russia-by-yanis-varoufakis-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "The Fossil-Fuel Endgame Doesn’t Require a COP Consensus",
     "data": "Wed, 25 Nov 2026 15:25:59 GMT",
     "fonte": "Project Syndicate",
     "autore": "Gernot Wagner",
-    "link": "https://www1.project-syndicate.org/commentary/fossil-fuel-phase-out-doesnt-require-success-at-cop-by-gernot-wagner-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/fossil-fuel-phase-out-doesnt-require-success-at-cop-by-gernot-wagner-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Who Controls America’s AI Chokepoint?",
     "data": "Wed, 25 Nov 2026 13:52:37 GMT",
     "fonte": "Project Syndicate",
     "autore": "Carla Norrlöf",
-    "link": "https://www1.project-syndicate.org/commentary/nvidia-scandal-who-controls-americas-ai-chokepoint-by-carla-norrlof-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+    "link": "https://www.project-syndicate.org/commentary/nvidia-scandal-who-controls-americas-ai-chokepoint-by-carla-norrlof-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Climate Change and the Environment",
@@ -651,6 +651,13 @@
     "link": "https://cepr.org/research/programme-areas/international-macroeconomics"
   },
   {
+    "titolo": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
+    "data": "2026-11-30T00:36:25Z",
+    "fonte": "Arts + Culture – The Conversation",
+    "autore": "Sarah Clifford, Postdoctoral fellow, UNSW ; Menzies School of Health Research",
+    "link": "https://theconversation.com/overcrowding-overserving-understaffing-live-music-punters-on-venues-and-sexual-safety-295973"
+  },
+  {
     "titolo": "The Coconut Children is a tender coming-of-age story about taking root between two worlds",
     "data": "2026-11-27T00:28:38Z",
     "fonte": "Arts + Culture – The Conversation",
@@ -712,13 +719,6 @@
     "fonte": "Arts + Culture – The Conversation",
     "autore": "Narelle Yeo, Associate Professor in Voice, Opera and Stagecraft, Director Music Theatre, Sydney Conservatorium of Music, University of Sydney",
     "link": "https://theconversation.com/silver-tongue-is-a-rollicking-queer-retelling-of-the-classic-tale-treasure-island-296819"
-  },
-  {
-    "titolo": "No one loved Aussie music more than Molly Meldrum",
-    "data": "2026-11-23T00:10:44Z",
-    "fonte": "Arts + Culture – The Conversation",
-    "autore": "Liz Giuffre, Associate Professor in Media, University of Technology Sydney",
-    "link": "https://theconversation.com/no-one-loved-aussie-music-more-than-molly-meldrum-293822"
   },
   {
     "titolo": "What happens when one rogue kid tells other children the truth about Santa",
@@ -791,6 +791,13 @@
     "link": "https://theconversation.com/ai-is-set-to-change-the-graduate-job-market-heres-how-unis-can-respond-295450"
   },
   {
+    "titolo": "Lead levels in the blood of Port Pirie’s children are rising once again",
+    "data": "2026-11-30T00:07:39Z",
+    "fonte": "Environment + Energy – The Conversation",
+    "autore": "Graeme Miller, Doctoral Student, Southern Cross University",
+    "link": "https://theconversation.com/lead-levels-in-the-blood-of-port-piries-children-are-rising-once-again-297154"
+  },
+  {
     "titolo": "The soil gives us food, clothing and clean air. But no international treaty protects it",
     "data": "2026-11-29T19:14:20Z",
     "fonte": "Environment + Energy – The Conversation",
@@ -854,11 +861,39 @@
     "link": "https://theconversation.com/what-it-was-like-to-watch-crucial-cop-climate-talks-fall-apart-at-the-last-minute-297270"
   },
   {
-    "titolo": "NSW has passed a special law for one coal mine. Here’s why that’s worrying",
-    "data": "2026-11-23T04:23:33Z",
-    "fonte": "Environment + Energy – The Conversation",
-    "autore": "Katherine Owens, Associate Professor of Environmental Law, University of Sydney",
-    "link": "https://theconversation.com/nsw-has-passed-a-special-law-for-one-coal-mine-heres-why-thats-worrying-296703"
+    "titolo": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
+    "data": "2026-11-30T06:19:40Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/view-from-the-hill-no-pressure-jim-but-the-budget-update-just-became-a-tougher-test-296265"
+  },
+  {
+    "titolo": "Labor’s primary vote at Victorian election was its lowest since 1902",
+    "data": "2026-11-30T06:11:30Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/labors-primary-vote-at-victorian-election-was-its-lowest-since-1902-297823"
+  },
+  {
+    "titolo": "While attention was on One Nation, the Greens had a historic result in Victoria – and may yet be the opposition",
+    "data": "2026-11-30T05:43:50Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Zareh Ghazarian, Associate Professor in Politics and International Relations, School of Social Sciences, Monash University",
+    "link": "https://theconversation.com/while-attention-was-on-one-nation-the-greens-had-a-historic-result-in-victoria-and-may-yet-be-the-opposition-297827"
+  },
+  {
+    "titolo": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+    "data": "2026-11-30T02:42:17Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Ross Tugade, PhD candidate, Faculty of Law & Justice, UNSW",
+    "link": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289"
+  },
+  {
+    "titolo": "All Blacks’ bruising season: are players paying the price of commercial demands?",
+    "data": "2026-11-30T01:08:37Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Dion Enari, Associate Professor, Ngā Wai a Te Tūī (Maori and Indigenous Research Centre) and School of Healthcare and Social Practice, UNITEC Institute of Technology",
+    "link": "https://theconversation.com/all-blacks-bruising-season-are-players-paying-the-price-of-commercial-demands-297289"
   },
   {
     "titolo": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
@@ -896,109 +931,74 @@
     "link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287"
   },
   {
-    "titolo": "Victoria state election: results at a glance",
-    "data": "2026-11-28T07:37:00Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Digital Storytelling Team, The Conversation",
-    "link": "https://theconversation.com/victoria-state-election-results-at-a-glance-296509"
-  },
-  {
-    "titolo": "From Beau Lamarre-Condon to Erin Patterson: the domestic and family violence we don’t name",
-    "data": "2026-11-27T05:53:23Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Rebecca Wilcoxson, Lecturer in Forensic Psychology, CQUniversity Australia",
-    "link": "https://theconversation.com/from-beau-lamarre-condon-to-erin-patterson-the-domestic-and-family-violence-we-dont-name-297619"
-  },
-  {
-    "titolo": "Australia’s new gas reservation policy aims to keep supply secure and prices low. Will it work?",
-    "data": "2026-11-27T04:29:46Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Samantha Hepburn, Professor of Law, Deakin University",
-    "link": "https://theconversation.com/australias-new-gas-reservation-policy-aims-to-keep-supply-secure-and-prices-low-will-it-work-297736"
-  },
-  {
-    "titolo": "How have the Kangaroos become such an AFLW powerhouse? And can the Demons upset them in the grand final?",
-    "data": "2026-11-27T04:02:57Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Erin Hoare, Associate Professor, The University of Melbourne",
-    "link": "https://theconversation.com/how-have-the-kangaroos-become-such-an-aflw-powerhouse-and-can-the-demons-upset-them-in-the-grand-final-297636"
-  },
-  {
-    "titolo": "NZ election final: right needs Opportunity to govern, uncharted political waters ahead",
-    "data": "2026-11-27T02:42:13Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Digital Storytelling Team, The Conversation",
-    "link": "https://theconversation.com/nz-election-final-right-needs-opportunity-to-govern-uncharted-political-waters-ahead-297127"
-  },
-  {
-    "titolo": "Your say: week beginning November 30",
-    "data": "2026-11-29T21:14:25Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Judy Ingham, Newsletter Producer, The Conversation",
-    "link": "https://theconversation.com/your-say-week-beginning-november-30-297810"
-  },
-  {
-    "titolo": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
-    "data": "2026-11-29T20:30:59Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Lyrian Daniel, Associate Professor in Architecture, Adelaide University",
-    "link": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159"
-  },
-  {
-    "titolo": "The soil gives us food, clothing and clean air. But no international treaty protects it",
-    "data": "2026-11-29T19:14:20Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Alex McBratney, Professor of Digital Agriculture & Soil Science; Director, Sydney Institute of Agriculture, University of Sydney",
-    "link": "https://theconversation.com/the-soil-gives-us-food-clothing-and-clean-air-but-no-international-treaty-protects-it-296949"
-  },
-  {
-    "titolo": "What happens when one rogue kid tells other children the truth about Santa",
-    "data": "2026-11-29T19:14:08Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Leigh Disney, Senior Lecturer in Early Childhood Education, Flinders University",
-    "link": "https://theconversation.com/what-happens-when-one-rogue-kid-tells-other-children-the-truth-about-santa-297651"
-  },
-  {
-    "titolo": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
-    "data": "2026-11-29T19:09:07Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Michael Dezuanni, Professor, Digital Media Research Centre, Queensland University of Technology",
-    "link": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503"
-  },
-  {
-    "titolo": "Proposed changes will give super funds more flexibility. What does it mean for your super?",
-    "data": "2026-11-29T19:08:12Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Natalie Peng, Lecturer in Accounting, The University of Queensland",
-    "link": "https://theconversation.com/proposed-changes-will-give-super-funds-more-flexibility-what-does-it-mean-for-your-super-296943"
-  },
-  {
-    "titolo": "NZ study: why people with borderline personality disorder face higher risk of death",
-    "data": "2026-11-29T17:41:54Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Ben Beaglehole, Associate Professor, Department of Psychological Medicine, University of Otago",
-    "link": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686"
-  },
-  {
-    "titolo": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
-    "data": "2026-11-29T05:04:51Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Josh Sunman, Associate Lecturer in Public Policy, Flinders University",
-    "link": "https://theconversation.com/one-nation-in-victoria-managed-a-strong-primary-vote-but-few-lower-house-seats-to-show-for-it-296499"
-  },
-  {
-    "titolo": "A ‘loveless landslide’ and a government vanquished – the Victorian election reveals our changing political landscape",
-    "data": "2026-11-29T03:40:03Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Paul Strangio, Emeritus Professor of Politics, Monash University",
-    "link": "https://theconversation.com/a-loveless-landslide-and-a-government-vanquished-the-victorian-election-reveals-our-changing-political-landscape-293536"
-  },
-  {
-    "titolo": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
-    "data": "2026-11-28T12:27:00Z",
+    "titolo": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
+    "data": "2026-11-30T06:19:40Z",
     "fonte": "Home – The Conversation",
     "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
-    "link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275"
+    "link": "https://theconversation.com/view-from-the-hill-no-pressure-jim-but-the-budget-update-just-became-a-tougher-test-296265"
+  },
+  {
+    "titolo": "Labor’s primary vote at Victorian election was its lowest since 1902",
+    "data": "2026-11-30T06:11:30Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/labors-primary-vote-at-victorian-election-was-its-lowest-since-1902-297823"
+  },
+  {
+    "titolo": "While attention was on One Nation, the Greens had a historic result in Victoria – and may yet be the opposition",
+    "data": "2026-11-30T05:43:50Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Zareh Ghazarian, Associate Professor in Politics and International Relations, School of Social Sciences, Monash University",
+    "link": "https://theconversation.com/while-attention-was-on-one-nation-the-greens-had-a-historic-result-in-victoria-and-may-yet-be-the-opposition-297827"
+  },
+  {
+    "titolo": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+    "data": "2026-11-30T02:42:17Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Ross Tugade, PhD candidate, Faculty of Law & Justice, UNSW",
+    "link": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289"
+  },
+  {
+    "titolo": "Do we really need to drink two litres of water a day?",
+    "data": "2026-11-30T01:30:51Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Emma Beckett, Senior Lecturer, Nutrition and Food Science, Australian Catholic University",
+    "link": "https://theconversation.com/do-we-really-need-to-drink-two-litres-of-water-a-day-292358"
+  },
+  {
+    "titolo": "All Blacks’ bruising season: are players paying the price of commercial demands?",
+    "data": "2026-11-30T01:08:37Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Dion Enari, Associate Professor, Ngā Wai a Te Tūī (Maori and Indigenous Research Centre) and School of Healthcare and Social Practice, UNITEC Institute of Technology",
+    "link": "https://theconversation.com/all-blacks-bruising-season-are-players-paying-the-price-of-commercial-demands-297289"
+  },
+  {
+    "titolo": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
+    "data": "2026-11-30T00:36:25Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Sarah Clifford, Postdoctoral fellow, UNSW ; Menzies School of Health Research",
+    "link": "https://theconversation.com/overcrowding-overserving-understaffing-live-music-punters-on-venues-and-sexual-safety-295973"
+  },
+  {
+    "titolo": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
+    "data": "2026-11-30T00:13:47Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Joanne Anderton, Assistant Researcher, School of Languages and Culture, The University of Queensland",
+    "link": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242"
+  },
+  {
+    "titolo": "Lead levels in the blood of Port Pirie’s children are rising once again",
+    "data": "2026-11-30T00:07:39Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Graeme Miller, Doctoral Student, Southern Cross University",
+    "link": "https://theconversation.com/lead-levels-in-the-blood-of-port-piries-children-are-rising-once-again-297154"
+  },
+  {
+    "titolo": "Should we have our own ‘big tech’ alternatives? What Australia can learn from Europe’s successes",
+    "data": "2026-11-29T23:58:36Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Kristina Mah, Academic Specialist & Lecturer, Art and Computer Science, The University of Melbourne",
+    "link": "https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387"
   },
   {
     "titolo": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
@@ -1351,74 +1351,74 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
-    "titolo": "Your say: week beginning November 30",
-    "data": "2026-11-29T21:14:25Z",
+    "titolo": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
+    "data": "2026-11-30T06:19:40Z",
     "fonte": "English – The Conversation",
-    "autore": "Judy Ingham, Newsletter Producer, The Conversation",
-    "link": "https://theconversation.com/your-say-week-beginning-november-30-297810"
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/view-from-the-hill-no-pressure-jim-but-the-budget-update-just-became-a-tougher-test-296265"
   },
   {
-    "titolo": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
-    "data": "2026-11-29T20:30:59Z",
+    "titolo": "Labor’s primary vote at Victorian election was its lowest since 1902",
+    "data": "2026-11-30T06:11:30Z",
     "fonte": "English – The Conversation",
-    "autore": "Lyrian Daniel, Associate Professor in Architecture, Adelaide University",
-    "link": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159"
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/labors-primary-vote-at-victorian-election-was-its-lowest-since-1902-297823"
   },
   {
-    "titolo": "The soil gives us food, clothing and clean air. But no international treaty protects it",
-    "data": "2026-11-29T19:14:20Z",
+    "titolo": "While attention was on One Nation, the Greens had a historic result in Victoria – and may yet be the opposition",
+    "data": "2026-11-30T05:43:50Z",
     "fonte": "English – The Conversation",
-    "autore": "Alex McBratney, Professor of Digital Agriculture & Soil Science; Director, Sydney Institute of Agriculture, University of Sydney",
-    "link": "https://theconversation.com/the-soil-gives-us-food-clothing-and-clean-air-but-no-international-treaty-protects-it-296949"
+    "autore": "Zareh Ghazarian, Associate Professor in Politics and International Relations, School of Social Sciences, Monash University",
+    "link": "https://theconversation.com/while-attention-was-on-one-nation-the-greens-had-a-historic-result-in-victoria-and-may-yet-be-the-opposition-297827"
   },
   {
-    "titolo": "What happens when one rogue kid tells other children the truth about Santa",
-    "data": "2026-11-29T19:14:08Z",
+    "titolo": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+    "data": "2026-11-30T02:42:17Z",
     "fonte": "English – The Conversation",
-    "autore": "Leigh Disney, Senior Lecturer in Early Childhood Education, Flinders University",
-    "link": "https://theconversation.com/what-happens-when-one-rogue-kid-tells-other-children-the-truth-about-santa-297651"
+    "autore": "Ross Tugade, PhD candidate, Faculty of Law & Justice, UNSW",
+    "link": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289"
   },
   {
-    "titolo": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
-    "data": "2026-11-29T19:09:07Z",
+    "titolo": "Do we really need to drink two litres of water a day?",
+    "data": "2026-11-30T01:30:51Z",
     "fonte": "English – The Conversation",
-    "autore": "Michael Dezuanni, Professor, Digital Media Research Centre, Queensland University of Technology",
-    "link": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503"
+    "autore": "Emma Beckett, Senior Lecturer, Nutrition and Food Science, Australian Catholic University",
+    "link": "https://theconversation.com/do-we-really-need-to-drink-two-litres-of-water-a-day-292358"
   },
   {
-    "titolo": "Proposed changes will give super funds more flexibility. What does it mean for your super?",
-    "data": "2026-11-29T19:08:12Z",
+    "titolo": "All Blacks’ bruising season: are players paying the price of commercial demands?",
+    "data": "2026-11-30T01:08:37Z",
     "fonte": "English – The Conversation",
-    "autore": "Natalie Peng, Lecturer in Accounting, The University of Queensland",
-    "link": "https://theconversation.com/proposed-changes-will-give-super-funds-more-flexibility-what-does-it-mean-for-your-super-296943"
+    "autore": "Dion Enari, Associate Professor, Ngā Wai a Te Tūī (Maori and Indigenous Research Centre) and School of Healthcare and Social Practice, UNITEC Institute of Technology",
+    "link": "https://theconversation.com/all-blacks-bruising-season-are-players-paying-the-price-of-commercial-demands-297289"
   },
   {
-    "titolo": "NZ study: why people with borderline personality disorder face higher risk of death",
-    "data": "2026-11-29T17:41:54Z",
+    "titolo": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
+    "data": "2026-11-30T00:36:25Z",
     "fonte": "English – The Conversation",
-    "autore": "Ben Beaglehole, Associate Professor, Department of Psychological Medicine, University of Otago",
-    "link": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686"
+    "autore": "Sarah Clifford, Postdoctoral fellow, UNSW ; Menzies School of Health Research",
+    "link": "https://theconversation.com/overcrowding-overserving-understaffing-live-music-punters-on-venues-and-sexual-safety-295973"
   },
   {
-    "titolo": "What gift does your dog really want for Christmas?",
-    "data": "2026-11-29T14:42:57Z",
+    "titolo": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
+    "data": "2026-11-30T00:13:47Z",
     "fonte": "English – The Conversation",
-    "autore": "Andrea V. Breen, Associate Professor, Family Relations and Human Development, University of Guelph",
-    "link": "https://theconversation.com/what-gift-does-your-dog-really-want-for-christmas-296228"
+    "autore": "Joanne Anderton, Assistant Researcher, School of Languages and Culture, The University of Queensland",
+    "link": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242"
   },
   {
-    "titolo": "Police are borrowing GTA VI’s imagery, but the game has spent decades satirizing them",
-    "data": "2026-11-29T14:38:32Z",
+    "titolo": "Lead levels in the blood of Port Pirie’s children are rising once again",
+    "data": "2026-11-30T00:07:39Z",
     "fonte": "English – The Conversation",
-    "autore": "Christopher J. Schneider, Professor of Sociology, Brandon University",
-    "link": "https://theconversation.com/police-are-borrowing-gta-vis-imagery-but-the-game-has-spent-decades-satirizing-them-297614"
+    "autore": "Graeme Miller, Doctoral Student, Southern Cross University",
+    "link": "https://theconversation.com/lead-levels-in-the-blood-of-port-piries-children-are-rising-once-again-297154"
   },
   {
-    "titolo": "When a CEO becomes too big to fire, who holds them accountable?",
-    "data": "2026-11-29T14:33:06Z",
+    "titolo": "Should we have our own ‘big tech’ alternatives? What Australia can learn from Europe’s successes",
+    "data": "2026-11-29T23:58:36Z",
     "fonte": "English – The Conversation",
-    "autore": "David R Hannah, SFU Beedie Professor of Business, Simon Fraser University",
-    "link": "https://theconversation.com/when-a-ceo-becomes-too-big-to-fire-who-holds-them-accountable-297793"
+    "autore": "Kristina Mah, Academic Specialist & Lecturer, Art and Computer Science, The University of Melbourne",
+    "link": "https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387"
   },
   {
     "titolo": "Cet animal est dépourvu de neurones et de muscles, mais il peut tout de même se déplacer, découvrez « Trichoplax »",
