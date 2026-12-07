@@ -280,6 +280,27 @@
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
   },
   {
+    "titolo": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+    "data": "2026-12-04T05:33:03Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Jainish H. Patel",
+    "link": "https://arxiv.org/abs/2612.06896v1"
+  },
+  {
+    "titolo": "Meditation Induced Modulation of Functional Connectivity",
+    "data": "2026-12-03T19:29:17Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Selin Aviyente",
+    "link": "https://arxiv.org/abs/2612.06460v1"
+  },
+  {
+    "titolo": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+    "data": "2026-12-03T19:21:19Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Lin Du",
+    "link": "https://arxiv.org/abs/2612.06449v1"
+  },
+  {
     "titolo": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
     "data": "2026-12-03T18:53:58Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
@@ -327,27 +348,6 @@
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
     "autore": "Cengiz Pehlevan",
     "link": "https://arxiv.org/abs/2612.05311v1"
-  },
-  {
-    "titolo": "The price of knowing how a network computes",
-    "data": "2026-11-05T18:55:31Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Haoming Peng",
-    "link": "https://arxiv.org/abs/2611.08469v3"
-  },
-  {
-    "titolo": "Encoding syntactic objects and Merge operations in function spaces",
-    "data": "2025-07-17T19:14:57Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Robert C. Berwick",
-    "link": "https://arxiv.org/abs/2507.13501v3"
-  },
-  {
-    "titolo": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
-    "data": "2025-11-11T14:25:13Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "William T. Redman",
-    "link": "https://arxiv.org/abs/2511.08292v3"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
@@ -791,6 +791,13 @@
     "link": "https://theconversation.com/us-schools-are-moving-away-from-ai-in-google-searches-should-australia-do-the-same-297160"
   },
   {
+    "titolo": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+    "data": "2026-12-06T22:37:26Z",
+    "fonte": "Environment + Energy – The Conversation",
+    "autore": "Anthony Wiskich, Visiting Fellow in Economics, Australian National University",
+    "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477"
+  },
+  {
     "titolo": "We’re in an intense El Niño – so why has Australia been so rainy?",
     "data": "2026-12-06T19:10:31Z",
     "fonte": "Environment + Energy – The Conversation",
@@ -854,11 +861,18 @@
     "link": "https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926"
   },
   {
-    "titolo": "Online food and shopping orders surge when it’s boiling hot. But delivery workers pay the price",
-    "data": "2026-12-01T19:14:57Z",
-    "fonte": "Environment + Energy – The Conversation",
-    "autore": "Joanna Horton, Postdoctoral Research Fellow, Centre for Policy Futures, The University of Queensland",
-    "link": "https://theconversation.com/online-food-and-shopping-orders-surge-when-its-boiling-hot-but-delivery-workers-pay-the-price-296475"
+    "titolo": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
+    "data": "2026-12-06T23:53:51Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Cody Lindsay, Lecturer, Exercise and Sport Science, Flinders University",
+    "link": "https://theconversation.com/very-few-bowlers-can-get-frighteningly-fast-a-biomechanist-explains-how-they-do-it-296808"
+  },
+  {
+    "titolo": "Labor and Albanese continue to slide to record lows in the polls",
+    "data": "2026-12-06T23:36:52Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/labor-and-albanese-continue-to-slide-to-record-lows-in-the-polls-297977"
   },
   {
     "titolo": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
@@ -917,18 +931,39 @@
     "link": "https://theconversation.com/i-refuse-to-be-an-absentee-dad-kieran-mcanulty-and-the-dilemmas-of-being-a-parent-in-power-298122"
   },
   {
-    "titolo": "Does the climate crisis threaten cricket’s future? It might depend on what level you play at",
-    "data": "2026-12-02T18:53:46Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Chris McMillan, Professional Teaching Fellow in Sociology, University of Auckland, Waipapa Taumata Rau",
-    "link": "https://theconversation.com/does-the-climate-crisis-threaten-crickets-future-it-might-depend-on-what-level-you-play-at-291768"
+    "titolo": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
+    "data": "2026-12-06T23:53:51Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Cody Lindsay, Lecturer, Exercise and Sport Science, Flinders University",
+    "link": "https://theconversation.com/very-few-bowlers-can-get-frighteningly-fast-a-biomechanist-explains-how-they-do-it-296808"
   },
   {
-    "titolo": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
-    "data": "2026-12-02T08:38:21Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
-    "link": "https://theconversation.com/view-from-the-hill-chalmers-sends-strong-message-about-federal-implications-of-victoria-after-pm-plays-them-down-297525"
+    "titolo": "Labor and Albanese continue to slide to record lows in the polls",
+    "data": "2026-12-06T23:36:52Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/labor-and-albanese-continue-to-slide-to-record-lows-in-the-polls-297977"
+  },
+  {
+    "titolo": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
+    "data": "2026-12-06T22:58:53Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Lynn Buckley, Senior Lecturer, Business School, University of Auckland, Waipapa Taumata Rau",
+    "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104"
+  },
+  {
+    "titolo": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+    "data": "2026-12-06T22:37:26Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Anthony Wiskich, Visiting Fellow in Economics, Australian National University",
+    "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477"
+  },
+  {
+    "titolo": "Your say: week beginning December 7",
+    "data": "2026-12-06T20:54:12Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Judy Ingham, Newsletter Producer, The Conversation",
+    "link": "https://theconversation.com/your-say-week-beginning-december-7-298465"
   },
   {
     "titolo": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
@@ -964,41 +999,6 @@
     "fonte": "Home – The Conversation",
     "autore": "Owain Emslie, Senior Associate, Disability Program, Grattan Institute",
     "link": "https://theconversation.com/the-government-can-buy-better-ndis-supports-for-people-with-disability-our-blueprint-shows-how-297399"
-  },
-  {
-    "titolo": "We’re in an intense El Niño – so why has Australia been so rainy?",
-    "data": "2026-12-06T19:10:31Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Linden Ashcroft, Senior Lecturer, Climate Science and Science Communication, The University of Melbourne",
-    "link": "https://theconversation.com/were-in-an-intense-el-nino-so-why-has-australia-been-so-rainy-298112"
-  },
-  {
-    "titolo": "Australian banks are marking up the average mortgage repayment by $8,000 a year - new research",
-    "data": "2026-12-06T19:10:19Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Piyush Tiwari, Professor of Property, The University of Melbourne",
-    "link": "https://theconversation.com/australian-banks-are-marking-up-the-average-mortgage-repayment-by-8-000-a-year-new-research-296291"
-  },
-  {
-    "titolo": "Disinformation is delaying climate action. How can universities help fight back?",
-    "data": "2026-12-06T17:25:36Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Maxwell Boykoff, Professor of Environmental Studies and Fellow in the Cooperative Institute for Research in Environmental Sciences (CIRES), University of Colorado Boulder",
-    "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515"
-  },
-  {
-    "titolo": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
-    "data": "2026-12-06T06:16:08Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Seema Khan, Lecturer/ Research Fellow, Deakin University",
-    "link": "https://theconversation.com/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-australian-dead-and-what-do-they-want-298453"
-  },
-  {
-    "titolo": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
-    "data": "2026-12-04T04:38:35Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Megan Watkins, Adjunct Professor, Institute for Culture and Society, Western Sydney University",
-    "link": "https://theconversation.com/victoria-wants-more-selective-schools-the-nsw-experience-suggests-this-is-not-a-smart-plan-298236"
   },
   {
     "titolo": "UK’s China strategy: how ‘citizen diplomacy’ could play a crucial role",
@@ -1211,6 +1211,13 @@
     "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767"
   },
   {
+    "titolo": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+    "data": "2026-12-06T23:03:16Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+    "link": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099"
+  },
+  {
     "titolo": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
     "data": "2026-12-05T12:32:36Z",
     "fonte": "The Conversation – Articles (US)",
@@ -1272,13 +1279,6 @@
     "fonte": "The Conversation – Articles (US)",
     "autore": "Leslie Lenkowsky, Professor Emeritus of  Public affairs and Philanthropic Studies, Indiana University",
     "link": "https://theconversation.com/how-the-tragic-triangle-shirtwaist-fire-inspired-newspapers-to-raise-money-for-the-poor-291522"
-  },
-  {
-    "titolo": "Religious freedom protections were once used to protect minorities – now they’re used to target them",
-    "data": "2026-12-04T13:34:05Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Orit Avishai, Professor of Sociology, Fordham University; Institute for Humane Studies",
-    "link": "https://theconversation.com/religious-freedom-protections-were-once-used-to-protect-minorities-now-theyre-used-to-target-them-295530"
   },
   {
     "titolo": "World Cup 2026 quiz",
@@ -1351,6 +1351,48 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
+    "titolo": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
+    "data": "2026-12-06T23:53:51Z",
+    "fonte": "English – The Conversation",
+    "autore": "Cody Lindsay, Lecturer, Exercise and Sport Science, Flinders University",
+    "link": "https://theconversation.com/very-few-bowlers-can-get-frighteningly-fast-a-biomechanist-explains-how-they-do-it-296808"
+  },
+  {
+    "titolo": "Labor and Albanese continue to slide to record lows in the polls",
+    "data": "2026-12-06T23:36:52Z",
+    "fonte": "English – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/labor-and-albanese-continue-to-slide-to-record-lows-in-the-polls-297977"
+  },
+  {
+    "titolo": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+    "data": "2026-12-06T23:03:16Z",
+    "fonte": "English – The Conversation",
+    "autore": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+    "link": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099"
+  },
+  {
+    "titolo": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
+    "data": "2026-12-06T22:58:53Z",
+    "fonte": "English – The Conversation",
+    "autore": "Lynn Buckley, Senior Lecturer, Business School, University of Auckland, Waipapa Taumata Rau",
+    "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104"
+  },
+  {
+    "titolo": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+    "data": "2026-12-06T22:37:26Z",
+    "fonte": "English – The Conversation",
+    "autore": "Anthony Wiskich, Visiting Fellow in Economics, Australian National University",
+    "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477"
+  },
+  {
+    "titolo": "Your say: week beginning December 7",
+    "data": "2026-12-06T20:54:12Z",
+    "fonte": "English – The Conversation",
+    "autore": "Judy Ingham, Newsletter Producer, The Conversation",
+    "link": "https://theconversation.com/your-say-week-beginning-december-7-298465"
+  },
+  {
     "titolo": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
     "data": "2026-12-06T19:11:32Z",
     "fonte": "English – The Conversation",
@@ -1377,48 +1419,6 @@
     "fonte": "English – The Conversation",
     "autore": "Katherine M. Ryan, Research Fellow (Parenting in an Unsteady World), Griffith University",
     "link": "https://theconversation.com/why-parents-can-struggle-when-their-child-finishes-year-12-and-what-can-help-298117"
-  },
-  {
-    "titolo": "The government can buy better NDIS supports for people with disability. Our blueprint shows how",
-    "data": "2026-12-06T19:10:42Z",
-    "fonte": "English – The Conversation",
-    "autore": "Owain Emslie, Senior Associate, Disability Program, Grattan Institute",
-    "link": "https://theconversation.com/the-government-can-buy-better-ndis-supports-for-people-with-disability-our-blueprint-shows-how-297399"
-  },
-  {
-    "titolo": "We’re in an intense El Niño – so why has Australia been so rainy?",
-    "data": "2026-12-06T19:10:31Z",
-    "fonte": "English – The Conversation",
-    "autore": "Linden Ashcroft, Senior Lecturer, Climate Science and Science Communication, The University of Melbourne",
-    "link": "https://theconversation.com/were-in-an-intense-el-nino-so-why-has-australia-been-so-rainy-298112"
-  },
-  {
-    "titolo": "Australian banks are marking up the average mortgage repayment by $8,000 a year - new research",
-    "data": "2026-12-06T19:10:19Z",
-    "fonte": "English – The Conversation",
-    "autore": "Piyush Tiwari, Professor of Property, The University of Melbourne",
-    "link": "https://theconversation.com/australian-banks-are-marking-up-the-average-mortgage-repayment-by-8-000-a-year-new-research-296291"
-  },
-  {
-    "titolo": "Disinformation is delaying climate action. How can universities help fight back?",
-    "data": "2026-12-06T17:25:36Z",
-    "fonte": "English – The Conversation",
-    "autore": "Maxwell Boykoff, Professor of Environmental Studies and Fellow in the Cooperative Institute for Research in Environmental Sciences (CIRES), University of Colorado Boulder",
-    "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515"
-  },
-  {
-    "titolo": "Oil spills: Just because contaminants disappear doesn’t mean their toxicity does",
-    "data": "2026-12-06T13:23:27Z",
-    "fonte": "English – The Conversation",
-    "autore": "Scott L. J. Hepditch, Ph.D. Student, Institut national de la recherche scientifique (INRS)",
-    "link": "https://theconversation.com/oil-spills-just-because-contaminants-disappear-doesnt-mean-their-toxicity-does-296239"
-  },
-  {
-    "titolo": "Colombia’s peace deal is 10 years old. Its war economy never left",
-    "data": "2026-12-06T12:43:11Z",
-    "fonte": "English – The Conversation",
-    "autore": "Philippe Le Billon, Professor, Geography Department and School of Public Policy & Global Affairs, University of British Columbia",
-    "link": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928"
   },
   {
     "titolo": "SpaceX prévoit de lancer un million de nouveaux satellites, mais leur impact environnemental n’a quasiment pas été évalué",
