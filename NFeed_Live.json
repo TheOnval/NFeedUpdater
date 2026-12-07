@@ -280,6 +280,90 @@
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
   },
   {
+    "titolo": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Zarreen Reza",
+    "link": "https://arxiv.org/abs/2612.06323"
+  },
+  {
+    "titolo": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Rakshitha Ireddi, Yashwanth Devavarapu, Ross D. Shachter",
+    "link": "https://arxiv.org/abs/2612.06327"
+  },
+  {
+    "titolo": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Yun-Yun Tsai, Renjie Li, Ming Yin, Xuyang Zhao, Duo Ding, Junfeng Yang",
+    "link": "https://arxiv.org/abs/2612.06334"
+  },
+  {
+    "titolo": "OwnPI: Your Own Principal Investigator",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Zhizhang Yuan, Gaorui Zhang, Jiajun Li, Hanwen Cao, Yang Yang",
+    "link": "https://arxiv.org/abs/2612.06341"
+  },
+  {
+    "titolo": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Paolo Ceravolo, Samira Maghool, Sylvio Barbon Jr",
+    "link": "https://arxiv.org/abs/2612.06345"
+  },
+  {
+    "titolo": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Jianqing Fan, Ruirong Feng, Qishuo Yin",
+    "link": "https://arxiv.org/abs/2612.06351"
+  },
+  {
+    "titolo": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Ziyi Shi, Chenlu Wang, Junjie Yang, Xusen Guo, Yuyan Li, Yusong Huang, Xinhu Zheng, Hongliang Lu, Hai Yang",
+    "link": "https://arxiv.org/abs/2612.06375"
+  },
+  {
+    "titolo": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Guang Yang, Fengchen Liu",
+    "link": "https://arxiv.org/abs/2612.06379"
+  },
+  {
+    "titolo": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Yiquan Liu, Sheng Chang, Webo Gao, Zirui Hu, Zheng Zhang",
+    "link": "https://arxiv.org/abs/2612.06384"
+  },
+  {
+    "titolo": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+    "data": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Muralidhar Kurni, Ramesh Krishnamaneni",
+    "link": "https://arxiv.org/abs/2612.06385"
+  },
+  {
+    "titolo": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+    "data": "2026-12-04T18:24:45Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Alireza Valizadeh",
+    "link": "https://arxiv.org/abs/2612.07920v1"
+  },
+  {
+    "titolo": "Graph-based analysis of inflammatory profiles in New Onset Refractory Status Epilepticus (NORSE)",
+    "data": "2026-06-23T09:42:40Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Mario Chavez",
+    "link": "https://arxiv.org/abs/2606.24351v2"
+  },
+  {
     "titolo": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
     "data": "2026-12-04T05:33:03Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
@@ -334,20 +418,6 @@
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
     "autore": "Jing Jin",
     "link": "https://arxiv.org/abs/2612.05765v1"
-  },
-  {
-    "titolo": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
-    "data": "2026-12-03T09:30:36Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Siddharth Panwar",
-    "link": "https://arxiv.org/abs/2612.05334v1"
-  },
-  {
-    "titolo": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
-    "data": "2026-12-03T09:18:30Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Cengiz Pehlevan",
-    "link": "https://arxiv.org/abs/2612.05311v1"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
@@ -441,6 +511,27 @@
     "link": "https://arxiv.org/abs/1803.06969v2"
   },
   {
+    "titolo": "Humanitarians seek $37 billion for aid operations in 2027",
+    "data": "Mon, 07 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168943"
+  },
+  {
+    "titolo": "Malawi: From surviving child marriage to running a business",
+    "data": "Sun, 06 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168939"
+  },
+  {
+    "titolo": "When harmony crosses borders",
+    "data": "Sun, 06 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168942"
+  },
+  {
     "titolo": "Deadly fighting derails Ebola response in DR Congo",
     "data": "Sun, 06 Dec 2026 12:00:00 +0000",
     "fonte": "UN News - Global perspective Human stories",
@@ -448,7 +539,7 @@
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168941"
   },
   {
-    "titolo": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+    "titolo": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
     "data": "Sat, 05 Dec 2026 12:00:00 +0000",
     "fonte": "UN News - Global perspective Human stories",
     "autore": "Anonimo",
@@ -490,25 +581,11 @@
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168932"
   },
   {
-    "titolo": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-    "data": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168931"
-  },
-  {
-    "titolo": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-    "data": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168930"
-  },
-  {
-    "titolo": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-    "data": "Thu, 03 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168929"
+    "titolo": "Creative Destruction in Europe Hinges on Europe’s Labor Markets",
+    "data": "Mon, 07 Dec 2026 10:46:56 GMT",
+    "fonte": "Project Syndicate",
+    "autore": "Philippe Aghion",
+    "link": "https://www.project-syndicate.org/commentary/how-europe-can-unleash-creative-disruption-and-maintain-social-welfare-by-philippe-aghion-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "The Fight Against Genocide Gets a New Weapon",
@@ -572,13 +649,6 @@
     "fonte": "Project Syndicate",
     "autore": "Siyi Liu",
     "link": "https://www.project-syndicate.org/commentary/sovereign-ai-an-illusion-no-one-can-control-whole-supply-chain-by-siyi-liu-and-aleksei-turobov-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
-  },
-  {
-    "titolo": "Why Yalta 2.0 Didn’t Happen",
-    "data": "Thu, 03 Dec 2026 12:12:58 GMT",
-    "fonte": "Project Syndicate",
-    "autore": "Joschka Fischer",
-    "link": "https://www.project-syndicate.org/commentary/us-china-russia-shenzhen-yalta-2-wasnt-to-be-by-joschka-fischer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Climate Change and the Environment",
@@ -861,6 +931,27 @@
     "link": "https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926"
   },
   {
+    "titolo": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
+    "data": "2026-12-07T06:01:16Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/treasury-forecasts-unemployment-to-peak-at-5-25-in-mid-2028-in-gloomy-updated-numbers-297522"
+  },
+  {
+    "titolo": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+    "data": "2026-12-07T04:18:10Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
+    "link": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477"
+  },
+  {
+    "titolo": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
+    "data": "2026-12-07T03:54:17Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Ran Porat, Affiliate Researcher, The Australian Centre for Jewish Civilisation, Monash University",
+    "link": "https://theconversation.com/gadi-eisenkot-has-formed-a-government-to-oust-netanyahu-but-it-may-be-the-most-fragile-in-israels-history-298467"
+  },
+  {
     "titolo": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
     "data": "2026-12-06T23:53:51Z",
     "fonte": "Politics + Society – The Conversation",
@@ -910,25 +1001,46 @@
     "link": "https://theconversation.com/politics-with-michelle-grattan-angus-taylor-promises-not-to-break-election-commitments-298231"
   },
   {
-    "titolo": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
-    "data": "2026-12-03T06:39:33Z",
-    "fonte": "Politics + Society – The Conversation",
+    "titolo": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
+    "data": "2026-12-07T06:01:16Z",
+    "fonte": "Home – The Conversation",
     "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
-    "link": "https://theconversation.com/grattan-on-friday-a-savings-mini-budget-could-be-quite-tart-for-some-voters-297526"
+    "link": "https://theconversation.com/treasury-forecasts-unemployment-to-peak-at-5-25-in-mid-2028-in-gloomy-updated-numbers-297522"
   },
   {
-    "titolo": "Is Myanmar’s military regime gaining legitimacy from the international community?",
-    "data": "2026-12-03T00:47:32Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Nicholas Coppel, Honorary Fellow, School of Social and Political Sciences, The University of Melbourne",
-    "link": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055"
+    "titolo": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+    "data": "2026-12-07T04:18:10Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
+    "link": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477"
   },
   {
-    "titolo": "‘I refuse to be an absentee dad.’ Kieran McAnulty and the dilemmas of being a parent in power",
-    "data": "2026-12-02T22:32:59Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Claire Timperley, Associate Professor of Politics, Te Herenga Waka — Victoria University of Wellington",
-    "link": "https://theconversation.com/i-refuse-to-be-an-absentee-dad-kieran-mcanulty-and-the-dilemmas-of-being-a-parent-in-power-298122"
+    "titolo": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
+    "data": "2026-12-07T03:54:17Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Ran Porat, Affiliate Researcher, The Australian Centre for Jewish Civilisation, Monash University",
+    "link": "https://theconversation.com/gadi-eisenkot-has-formed-a-government-to-oust-netanyahu-but-it-may-be-the-most-fragile-in-israels-history-298467"
+  },
+  {
+    "titolo": "Australia is running out of time to replace our supercomputers. Here’s what we stand to lose",
+    "data": "2026-12-07T03:32:00Z",
+    "fonte": "Home – The Conversation",
+    "autore": "John Taylor, Professor, School of Computing, Australian National University",
+    "link": "https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988"
+  },
+  {
+    "titolo": "What would Australia’s first Ebola case mean? Do we have a plan?",
+    "data": "2026-12-07T03:13:37Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Allen Cheng, Professor of Infectious Diseases, Monash University",
+    "link": "https://theconversation.com/what-would-australias-first-ebola-case-mean-do-we-have-a-plan-298478"
+  },
+  {
+    "titolo": "Soon, the tax office will have to tell businesses more about how it uses AI. But there’s a catch",
+    "data": "2026-12-07T02:49:20Z",
+    "fonte": "Home – The Conversation",
+    "autore": "HM (Dika) Sembiring, Associate Lecturer in Law, Western Sydney University",
+    "link": "https://theconversation.com/soon-the-tax-office-will-have-to-tell-businesses-more-about-how-it-uses-ai-but-theres-a-catch-296679"
   },
   {
     "titolo": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
@@ -959,46 +1071,39 @@
     "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477"
   },
   {
-    "titolo": "Your say: week beginning December 7",
-    "data": "2026-12-06T20:54:12Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Judy Ingham, Newsletter Producer, The Conversation",
-    "link": "https://theconversation.com/your-say-week-beginning-december-7-298465"
+    "titolo": "The new London Museum offers a thought-provoking portrait of the city across time",
+    "data": "2026-12-07T11:54:57Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "George Legg, Reader in Urban Studies, Head of Department, Interdisciplinary Humanities, King's College London",
+    "link": "https://theconversation.com/the-new-london-museum-offers-a-thought-provoking-portrait-of-the-city-across-time-298308"
   },
   {
-    "titolo": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
-    "data": "2026-12-06T19:11:32Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Cameron Edmond, Senior Lecturer in Game Development, Macquarie University",
-    "link": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832"
+    "titolo": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+    "data": "2026-12-07T11:40:38Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Kata Szekeres, Early Career Researcher and Scientist in Climate Adaptation and Cultural Heritage, Aalborg University",
+    "link": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003"
   },
   {
-    "titolo": "Human babies are better than AI at learning language",
-    "data": "2026-12-06T19:11:20Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Joshua K Hartshorne, Associate Professor of Psychology, University of Sydney",
-    "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"
+    "titolo": "‘I am as innocent as the child in the cradle’ – how historic cases can inform today’s miscarriages of justice",
+    "data": "2026-12-07T10:22:21Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Niamh Howlin, Professor of Law, University College Dublin",
+    "link": "https://theconversation.com/i-am-as-innocent-as-the-child-in-the-cradle-how-historic-cases-can-inform-todays-miscarriages-of-justice-290980"
   },
   {
-    "titolo": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
-    "data": "2026-12-06T19:11:07Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Clive Williams, Visiting Professor, Australian Defence Force Academy, UNSW",
-    "link": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851"
+    "titolo": "Menstrual cycle and vaccines: why you might notice side-effects more at certain times of the month – and why you shouldn’t delay your jab",
+    "data": "2026-12-07T10:21:04Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Rebecca Sear, Director of the Centre for Culture and Evolution, Brunel University of London",
+    "link": "https://theconversation.com/menstrual-cycle-and-vaccines-why-you-might-notice-side-effects-more-at-certain-times-of-the-month-and-why-you-shouldnt-delay-your-jab-297200"
   },
   {
-    "titolo": "Why parents can struggle when their child finishes Year 12. And what can help",
-    "data": "2026-12-06T19:10:54Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Katherine M. Ryan, Research Fellow (Parenting in an Unsteady World), Griffith University",
-    "link": "https://theconversation.com/why-parents-can-struggle-when-their-child-finishes-year-12-and-what-can-help-298117"
-  },
-  {
-    "titolo": "The government can buy better NDIS supports for people with disability. Our blueprint shows how",
-    "data": "2026-12-06T19:10:42Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Owain Emslie, Senior Associate, Disability Program, Grattan Institute",
-    "link": "https://theconversation.com/the-government-can-buy-better-ndis-supports-for-people-with-disability-our-blueprint-shows-how-297399"
+    "titolo": "Feeling the pressure of festive shopping? Here’s how to avoid the financial and environmental costs of ‘holiday bargains’",
+    "data": "2026-12-07T10:21:00Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Narmin Nahidi, Assistant Professor in Finance, University of Exeter",
+    "link": "https://theconversation.com/feeling-the-pressure-of-festive-shopping-heres-how-to-avoid-the-financial-and-environmental-costs-of-holiday-bargains-298257"
   },
   {
     "titolo": "UK’s China strategy: how ‘citizen diplomacy’ could play a crucial role",
@@ -1034,41 +1139,6 @@
     "fonte": "The Conversation – Articles (UK)",
     "autore": "Garry Crawford, Professor of Cultural Sociology, University of Salford",
     "link": "https://theconversation.com/from-keith-richards-to-cool-dog-gta-6s-easter-eggs-reveal-how-games-have-moved-from-the-edges-of-culture-to-the-centre-298223"
-  },
-  {
-    "titolo": "Mrs Bennet’s redemption arc – what to watch and read this week",
-    "data": "2026-12-04T13:21:48Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Naomi Joseph, Arts + Culture Editor, The Conversation",
-    "link": "https://theconversation.com/mrs-bennets-redemption-arc-what-to-watch-and-read-this-week-298176"
-  },
-  {
-    "titolo": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
-    "data": "2026-12-04T13:18:34Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Adam Hart, Professor of Conservation Ecology, University of Gloucestershire",
-    "link": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444"
-  },
-  {
-    "titolo": "Pride and Prejudice: the real Georgian scandals behind Lydia’s underage elopement with Wickham",
-    "data": "2026-12-04T12:47:14Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Lucy Thompson, Lecturer in Nineteenth-Century Literature and Creative Writing, Aberystwyth University",
-    "link": "https://theconversation.com/pride-and-prejudice-the-real-georgian-scandals-behind-lydias-underage-elopement-with-wickham-298286"
-  },
-  {
-    "titolo": "Still coughing and sniffling after a cold? Here’s what’s going on",
-    "data": "2026-12-04T12:38:44Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Manal Mohammed, Senior Lecturer, Medical Microbiology, University of Westminster",
-    "link": "https://theconversation.com/still-coughing-and-sniffling-after-a-cold-heres-whats-going-on-298048"
-  },
-  {
-    "titolo": "Plans to clamp down on NDAs for abuse victims could still leave vulnerable workers silenced",
-    "data": "2026-12-04T12:34:47Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Christina Julios, Associate Lecturer in Sociology, The Open University",
-    "link": "https://theconversation.com/plans-to-clamp-down-on-ndas-for-abuse-victims-could-still-leave-vulnerable-workers-silenced-298293"
   },
   {
     "titolo": "From Keith Richards to Cool Dog, GTA 6’s Easter eggs reveal how games have moved from the edges of culture to the centre",
@@ -1141,6 +1211,20 @@
     "link": "https://theconversation.com/climate-change-could-dramatically-alter-habitats-for-britains-birds-of-prey-new-research-297611"
   },
   {
+    "titolo": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+    "data": "2026-12-07T11:40:38Z",
+    "fonte": "Environment – The Conversation",
+    "autore": "Kata Szekeres, Early Career Researcher and Scientist in Climate Adaptation and Cultural Heritage, Aalborg University",
+    "link": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003"
+  },
+  {
+    "titolo": "Feeling the pressure of festive shopping? Here’s how to avoid the financial and environmental costs of ‘holiday bargains’",
+    "data": "2026-12-07T10:21:00Z",
+    "fonte": "Environment – The Conversation",
+    "autore": "Narmin Nahidi, Assistant Professor in Finance, University of Exeter",
+    "link": "https://theconversation.com/feeling-the-pressure-of-festive-shopping-heres-how-to-avoid-the-financial-and-environmental-costs-of-holiday-bargains-298257"
+  },
+  {
     "titolo": "Four shark myths Hollywood keeps swimming back to",
     "data": "2026-12-04T14:45:32Z",
     "fonte": "Environment – The Conversation",
@@ -1195,20 +1279,6 @@
     "fonte": "Environment – The Conversation",
     "autore": "Wesley Malcorps, Research Fellow, Institute of Aquaculture",
     "link": "https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875"
-  },
-  {
-    "titolo": "Artificial lights cause extensive genetic changes in bats – new research",
-    "data": "2026-11-30T11:52:49Z",
-    "fonte": "Environment – The Conversation",
-    "autore": "Emma Stone, Reader (Associate Professor) in the Milner Centre for Evolution, University of Bath",
-    "link": "https://theconversation.com/artificial-lights-cause-extensive-genetic-changes-in-bats-new-research-297186"
-  },
-  {
-    "titolo": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
-    "data": "2026-11-28T10:44:20Z",
-    "fonte": "Environment – The Conversation",
-    "autore": "Eloise Marais, Professor of Atmospheric Chemistry and Air Quality, UCL",
-    "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767"
   },
   {
     "titolo": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
@@ -1351,74 +1421,74 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
-    "titolo": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
-    "data": "2026-12-06T23:53:51Z",
+    "titolo": "The new London Museum offers a thought-provoking portrait of the city across time",
+    "data": "2026-12-07T11:54:57Z",
     "fonte": "English – The Conversation",
-    "autore": "Cody Lindsay, Lecturer, Exercise and Sport Science, Flinders University",
-    "link": "https://theconversation.com/very-few-bowlers-can-get-frighteningly-fast-a-biomechanist-explains-how-they-do-it-296808"
+    "autore": "George Legg, Reader in Urban Studies, Head of Department, Interdisciplinary Humanities, King's College London",
+    "link": "https://theconversation.com/the-new-london-museum-offers-a-thought-provoking-portrait-of-the-city-across-time-298308"
   },
   {
-    "titolo": "Labor and Albanese continue to slide to record lows in the polls",
-    "data": "2026-12-06T23:36:52Z",
+    "titolo": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+    "data": "2026-12-07T11:40:38Z",
     "fonte": "English – The Conversation",
-    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
-    "link": "https://theconversation.com/labor-and-albanese-continue-to-slide-to-record-lows-in-the-polls-297977"
+    "autore": "Kata Szekeres, Early Career Researcher and Scientist in Climate Adaptation and Cultural Heritage, Aalborg University",
+    "link": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003"
   },
   {
-    "titolo": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
-    "data": "2026-12-06T23:03:16Z",
+    "titolo": "‘I am as innocent as the child in the cradle’ – how historic cases can inform today’s miscarriages of justice",
+    "data": "2026-12-07T10:22:21Z",
     "fonte": "English – The Conversation",
-    "autore": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
-    "link": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099"
+    "autore": "Niamh Howlin, Professor of Law, University College Dublin",
+    "link": "https://theconversation.com/i-am-as-innocent-as-the-child-in-the-cradle-how-historic-cases-can-inform-todays-miscarriages-of-justice-290980"
   },
   {
-    "titolo": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
-    "data": "2026-12-06T22:58:53Z",
+    "titolo": "Menstrual cycle and vaccines: why you might notice side-effects more at certain times of the month – and why you shouldn’t delay your jab",
+    "data": "2026-12-07T10:21:04Z",
     "fonte": "English – The Conversation",
-    "autore": "Lynn Buckley, Senior Lecturer, Business School, University of Auckland, Waipapa Taumata Rau",
-    "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104"
+    "autore": "Rebecca Sear, Director of the Centre for Culture and Evolution, Brunel University of London",
+    "link": "https://theconversation.com/menstrual-cycle-and-vaccines-why-you-might-notice-side-effects-more-at-certain-times-of-the-month-and-why-you-shouldnt-delay-your-jab-297200"
   },
   {
-    "titolo": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
-    "data": "2026-12-06T22:37:26Z",
+    "titolo": "Feeling the pressure of festive shopping? Here’s how to avoid the financial and environmental costs of ‘holiday bargains’",
+    "data": "2026-12-07T10:21:00Z",
     "fonte": "English – The Conversation",
-    "autore": "Anthony Wiskich, Visiting Fellow in Economics, Australian National University",
-    "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477"
+    "autore": "Narmin Nahidi, Assistant Professor in Finance, University of Exeter",
+    "link": "https://theconversation.com/feeling-the-pressure-of-festive-shopping-heres-how-to-avoid-the-financial-and-environmental-costs-of-holiday-bargains-298257"
   },
   {
-    "titolo": "Your say: week beginning December 7",
-    "data": "2026-12-06T20:54:12Z",
+    "titolo": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
+    "data": "2026-12-07T06:01:16Z",
     "fonte": "English – The Conversation",
-    "autore": "Judy Ingham, Newsletter Producer, The Conversation",
-    "link": "https://theconversation.com/your-say-week-beginning-december-7-298465"
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/treasury-forecasts-unemployment-to-peak-at-5-25-in-mid-2028-in-gloomy-updated-numbers-297522"
   },
   {
-    "titolo": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
-    "data": "2026-12-06T19:11:32Z",
+    "titolo": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+    "data": "2026-12-07T04:18:10Z",
     "fonte": "English – The Conversation",
-    "autore": "Cameron Edmond, Senior Lecturer in Game Development, Macquarie University",
-    "link": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832"
+    "autore": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
+    "link": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477"
   },
   {
-    "titolo": "Human babies are better than AI at learning language",
-    "data": "2026-12-06T19:11:20Z",
+    "titolo": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
+    "data": "2026-12-07T03:54:17Z",
     "fonte": "English – The Conversation",
-    "autore": "Joshua K Hartshorne, Associate Professor of Psychology, University of Sydney",
-    "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"
+    "autore": "Ran Porat, Affiliate Researcher, The Australian Centre for Jewish Civilisation, Monash University",
+    "link": "https://theconversation.com/gadi-eisenkot-has-formed-a-government-to-oust-netanyahu-but-it-may-be-the-most-fragile-in-israels-history-298467"
   },
   {
-    "titolo": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
-    "data": "2026-12-06T19:11:07Z",
+    "titolo": "Australia is running out of time to replace our supercomputers. Here’s what we stand to lose",
+    "data": "2026-12-07T03:32:00Z",
     "fonte": "English – The Conversation",
-    "autore": "Clive Williams, Visiting Professor, Australian Defence Force Academy, UNSW",
-    "link": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851"
+    "autore": "John Taylor, Professor, School of Computing, Australian National University",
+    "link": "https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988"
   },
   {
-    "titolo": "Why parents can struggle when their child finishes Year 12. And what can help",
-    "data": "2026-12-06T19:10:54Z",
+    "titolo": "What would Australia’s first Ebola case mean? Do we have a plan?",
+    "data": "2026-12-07T03:13:37Z",
     "fonte": "English – The Conversation",
-    "autore": "Katherine M. Ryan, Research Fellow (Parenting in an Unsteady World), Griffith University",
-    "link": "https://theconversation.com/why-parents-can-struggle-when-their-child-finishes-year-12-and-what-can-help-298117"
+    "autore": "Allen Cheng, Professor of Infectious Diseases, Monash University",
+    "link": "https://theconversation.com/what-would-australias-first-ebola-case-mean-do-we-have-a-plan-298478"
   },
   {
     "titolo": "SpaceX prévoit de lancer un million de nouveaux satellites, mais leur impact environnemental n’a quasiment pas été évalué",
