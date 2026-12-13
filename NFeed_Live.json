@@ -168,13 +168,6 @@
     "link": "https://elifesciences.org/articles/108562"
   },
   {
-    "titolo": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
-    "data": "Wed, 09 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "tejasramdas@g.harvard.edu (Tejas Ramdas)",
-    "link": "https://elifesciences.org/articles/112314"
-  },
-  {
     "titolo": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
     "data": "Wed, 09 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -182,11 +175,11 @@
     "link": "https://elifesciences.org/articles/110788"
   },
   {
-    "titolo": "Macrophages drive inguinal fat pad and lymph node remodelling in response to peripheral inflammation",
-    "data": "Tue, 08 Dec 2026 00:00:00 +0000",
+    "titolo": "A quantitative portrait of habituation in <i>Stentor coeruleus</i>",
+    "data": "Wed, 09 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "robin.bartolini@chuv.ch (Stefan Weidt)",
-    "link": "https://elifesciences.org/articles/110836"
+    "autore": "tejasramdas@g.harvard.edu (Tejas Ramdas)",
+    "link": "https://elifesciences.org/articles/112314"
   },
   {
     "titolo": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders",
@@ -196,11 +189,11 @@
     "link": "https://elifesciences.org/articles/112129"
   },
   {
-    "titolo": "Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent",
+    "titolo": "Evolutionary remodeling of non-canonical ORF translation in mammals",
     "data": "Tue, 08 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "david.gems@ucl.ac.uk (Xiaoyu Sun)",
-    "link": "https://elifesciences.org/articles/110620"
+    "autore": "hong_zhang@lzu.edu.cn (Ziyang Zhu)",
+    "link": "https://elifesciences.org/articles/109128"
   },
   {
     "titolo": "Working memory guides perceptual decisions through fast capture and slow drift",
@@ -208,6 +201,13 @@
     "fonte": "eLife: latest articles",
     "autore": "hyungbum@wustl.edu (Weiwei Zhang)",
     "link": "https://elifesciences.org/articles/110055"
+  },
+  {
+    "titolo": "Macrophages drive inguinal fat pad and lymph node remodelling in response to peripheral inflammation",
+    "data": "Tue, 08 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "robin.bartolini@chuv.ch (Stefan Weidt)",
+    "link": "https://elifesciences.org/articles/110836"
   },
   {
     "titolo": "Skin conditions and symptoms  -- EMBASE via embase.com",
@@ -441,6 +441,13 @@
     "link": "https://arxiv.org/abs/1803.06969v2"
   },
   {
+    "titolo": "Bringing war-torn Gaza’s historic Firas Market back to life",
+    "data": "Sat, 12 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+  },
+  {
     "titolo": "‘The world can change’: Children take centre stage as UNICEF turns 80",
     "data": "Fri, 11 Dec 2026 12:00:00 +0000",
     "fonte": "UN News - Global perspective Human stories",
@@ -502,13 +509,6 @@
     "fonte": "UN News - Global perspective Human stories",
     "autore": "Anonimo",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168981"
-  },
-  {
-    "titolo": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "data": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1168980"
   },
   {
     "titolo": "More Representatives Means Less Representation in India",
@@ -1211,6 +1211,13 @@
     "link": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003"
   },
   {
+    "titolo": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+    "data": "2026-12-12T22:03:18Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service",
+    "link": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808"
+  },
+  {
     "titolo": "The AI Policy of The Conversation U.S.",
     "data": "2026-12-11T14:01:32Z",
     "fonte": "The Conversation – Articles (US)",
@@ -1272,13 +1279,6 @@
     "fonte": "The Conversation – Articles (US)",
     "autore": "Mary R. Zielinski, Adjunct Professor of Health Administration, Medical University of South Carolina; University of North Florida",
     "link": "https://theconversation.com/florida-set-to-avoid-the-cost-of-new-federal-health-insurance-rules-but-only-because-it-insures-fewer-people-294557"
-  },
-  {
-    "titolo": "AI cyberattacks have quickly become the norm – how they work and what can be done about them",
-    "data": "2026-12-11T13:15:01Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Ahmed M. Hamza, Associate Teaching Professor of Computer Science, University of Colorado Boulder",
-    "link": "https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585"
   },
   {
     "titolo": "World Cup 2026 quiz",
@@ -1351,6 +1351,13 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
+    "titolo": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+    "data": "2026-12-12T22:03:18Z",
+    "fonte": "English – The Conversation",
+    "autore": "Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service",
+    "link": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808"
+  },
+  {
     "titolo": "An international stabilisation force is about to deploy to Gaza – but it faces some severe challenges",
     "data": "2026-12-11T16:57:00Z",
     "fonte": "English – The Conversation",
@@ -1412,13 +1419,6 @@
     "fonte": "English – The Conversation",
     "autore": "Negar Katirai, Clinical Law Professor and Director, Domestic Violence Law Clinic, University of Arizona",
     "link": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351"
-  },
-  {
-    "titolo": "Why your holiday memories keep changing – and how misremembering together can be a gift",
-    "data": "2026-12-11T13:16:35Z",
-    "fonte": "English – The Conversation",
-    "autore": "Gabrielle Principe, Professor of Psychology, College of Charleston",
-    "link": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119"
   },
   {
     "titolo": "Existe-t-il d’autres mondes habitables ? La mission PLATO scrute les exoplanètes",
