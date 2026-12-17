@@ -140,6 +140,13 @@
     "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003708"
   },
   {
+    "titolo": "Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation",
+    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "yulongli@pku.edu.cn (Yulong Li)",
+    "link": "https://elifesciences.org/articles/111113"
+  },
+  {
     "titolo": "A surviving beta cell subpopulation enriched in patients with T1D",
     "data": "Wed, 16 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -154,13 +161,6 @@
     "link": "https://elifesciences.org/articles/111725"
   },
   {
-    "titolo": "Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation",
-    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "yulongli@pku.edu.cn (Yulong Li)",
-    "link": "https://elifesciences.org/articles/111113"
-  },
-  {
     "titolo": "The structure of Egalitarian in complex with the <i>K10</i> TLS reveals a modular binding surface required for function",
     "data": "Wed, 16 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -168,32 +168,11 @@
     "link": "https://elifesciences.org/articles/110988"
   },
   {
-    "titolo": "The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring",
+    "titolo": "Reproductive experience promotes permanent body growth independently of growth hormone",
     "data": "Tue, 15 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "anna.jazwinska@unifr.ch (Vincent Hisler)",
-    "link": "https://elifesciences.org/articles/109441"
-  },
-  {
-    "titolo": "Monkeys see like we do but with important qualitative differences",
-    "data": "Tue, 15 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "sparun@iisc.ac.in (Thomas Cherian)",
-    "link": "https://elifesciences.org/articles/110743"
-  },
-  {
-    "titolo": "Gelsolin counteracts ER stress-driven inflammatory circuits in psoriasis-like dermatitis",
-    "data": "Tue, 15 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "ori.daisuke@kagawa-u.ac.jp (Yutaro Kumagai)",
-    "link": "https://elifesciences.org/articles/109970"
-  },
-  {
-    "titolo": "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules",
-    "data": "Tue, 15 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "jfraser@fraserlab.com (Nevan J Krogan)",
-    "link": "https://elifesciences.org/articles/111841"
+    "autore": "jdonato@icb.usp.br (Willian O dos Santos)",
+    "link": "https://elifesciences.org/articles/111456"
   },
   {
     "titolo": "Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution",
@@ -203,11 +182,32 @@
     "link": "https://elifesciences.org/articles/109286"
   },
   {
-    "titolo": "Reproductive experience promotes permanent body growth independently of growth hormone",
+    "titolo": "Gelsolin counteracts ER stress-driven inflammatory circuits in psoriasis-like dermatitis",
     "data": "Tue, 15 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "jdonato@icb.usp.br (Willian O dos Santos)",
-    "link": "https://elifesciences.org/articles/111456"
+    "autore": "ori.daisuke@kagawa-u.ac.jp (Yutaro Kumagai)",
+    "link": "https://elifesciences.org/articles/109970"
+  },
+  {
+    "titolo": "The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring",
+    "data": "Tue, 15 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "anna.jazwinska@unifr.ch (Vincent Hisler)",
+    "link": "https://elifesciences.org/articles/109441"
+  },
+  {
+    "titolo": "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules",
+    "data": "Tue, 15 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "jfraser@fraserlab.com (Nevan J Krogan)",
+    "link": "https://elifesciences.org/articles/111841"
+  },
+  {
+    "titolo": "Monkeys see like we do but with important qualitative differences",
+    "data": "Tue, 15 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "sparun@iisc.ac.in (Thomas Cherian)",
+    "link": "https://elifesciences.org/articles/110743"
   },
   {
     "titolo": "Skin conditions and symptoms  -- EMBASE via embase.com",
@@ -278,6 +278,76 @@
     "fonte": "PubMed Search Strategies",
     "autore": "Cindy Schmidt, M.D., M.L.S. (noreply@blogger.com)",
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
+  },
+  {
+    "titolo": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Amal Alamri, Jiaming Cui",
+    "link": "https://arxiv.org/abs/2612.25152"
+  },
+  {
+    "titolo": "Calibrating Agentic LLMs for Clinical Prediction",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang",
+    "link": "https://arxiv.org/abs/2612.25160"
+  },
+  {
+    "titolo": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Nisarg Parikh, Andrew Lan",
+    "link": "https://arxiv.org/abs/2612.25177"
+  },
+  {
+    "titolo": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan",
+    "link": "https://arxiv.org/abs/2612.25198"
+  },
+  {
+    "titolo": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu",
+    "link": "https://arxiv.org/abs/2612.25217"
+  },
+  {
+    "titolo": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Junjie Zhou, Chenhua Wang, Kang Wang, Menglin Huang, Shiyou Chen",
+    "link": "https://arxiv.org/abs/2612.25247"
+  },
+  {
+    "titolo": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He",
+    "link": "https://arxiv.org/abs/2612.25282"
+  },
+  {
+    "titolo": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Bing Dai, Junlin Liu",
+    "link": "https://arxiv.org/abs/2612.25352"
+  },
+  {
+    "titolo": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Thomas Paviot, Virginie Fortineau, Samir Lamouri",
+    "link": "https://arxiv.org/abs/2612.25357"
+  },
+  {
+    "titolo": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+    "data": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\\'etan Marceau Caron, Hager Radi Abdelwahed",
+    "link": "https://arxiv.org/abs/2612.25373"
   },
   {
     "titolo": "Are we aligned yet?",
@@ -581,6 +651,76 @@
     "link": "https://www.project-syndicate.org/commentary/private-credit-fears-are-overblown-by-dambisa-moyo-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
+    "titolo": "Climate Change and the Environment",
+    "data": "Thu, 18 Apr 2024 08:40:01 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/climate-change-and-environment"
+  },
+  {
+    "titolo": "Public Policy",
+    "data": "Thu, 08 Dec 2022 13:40:01 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/public-policy"
+  },
+  {
+    "titolo": "Human Resources",
+    "data": "Tue, 08 Nov 2022 15:30:59 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/human-resources"
+  },
+  {
+    "titolo": "Transition Economics",
+    "data": "Thu, 03 Nov 2022 13:40:01 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/transition-economics"
+  },
+  {
+    "titolo": "Institutions and Economic Performance",
+    "data": "Thu, 03 Nov 2022 13:40:01 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/institutions-and-economic-performance"
+  },
+  {
+    "titolo": "Applied Macroeconomics",
+    "data": "Thu, 03 Nov 2022 12:43:17 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/applied-macroeconomics"
+  },
+  {
+    "titolo": "Banking and Corporate Finance",
+    "data": "Tue, 06 Sep 2022 13:00:01 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/banking-and-corporate-finance"
+  },
+  {
+    "titolo": "Asset Pricing",
+    "data": "Tue, 06 Sep 2022 13:00:01 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/asset-pricing"
+  },
+  {
+    "titolo": "Transition Economics",
+    "data": "Tue, 09 Aug 2022 16:13:04 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/transition-economics-0"
+  },
+  {
+    "titolo": "International Macroeconomics",
+    "data": "Tue, 09 Aug 2022 16:13:04 +0000",
+    "fonte": "CEPR",
+    "autore": "Anonymous",
+    "link": "https://cepr.org/research/programme-areas/international-macroeconomics"
+  },
+  {
     "titolo": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
     "data": "2026-12-16T19:10:28Z",
     "fonte": "Arts + Culture – The Conversation",
@@ -791,6 +931,20 @@
     "link": "https://theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818"
   },
   {
+    "titolo": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
+    "data": "2026-12-17T07:34:20Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/victorian-upper-house-result-16-coalition-nine-one-nation-nine-greens-six-labor-299180"
+  },
+  {
+    "titolo": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+    "data": "2026-12-17T06:36:50Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501"
+  },
+  {
     "titolo": "Why are cats so revered in Islam?",
     "data": "2026-12-17T03:56:30Z",
     "fonte": "Politics + Society – The Conversation",
@@ -847,18 +1001,32 @@
     "link": "https://theconversation.com/canberra-police-are-crowdsourcing-dashcam-footage-to-catch-dangerous-driving-should-more-states-do-the-same-298603"
   },
   {
-    "titolo": "NACC refers former aged care pricing commissioner for possible prosecution for ‘serious corrupt conduct’",
-    "data": "2026-12-14T01:25:31Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
-    "link": "https://theconversation.com/nacc-refers-former-aged-care-pricing-commissioner-for-possible-prosecution-for-serious-corrupt-conduct-298506"
+    "titolo": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
+    "data": "2026-12-17T07:34:20Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/victorian-upper-house-result-16-coalition-nine-one-nation-nine-greens-six-labor-299180"
   },
   {
-    "titolo": "Coalition wins 74 of 88 lower house seats at Victorian election, with just three for Labor",
-    "data": "2026-12-13T22:52:57Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
-    "link": "https://theconversation.com/coalition-wins-74-of-88-lower-house-seats-at-victorian-election-with-just-three-for-labor-298862"
+    "titolo": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+    "data": "2026-12-17T06:36:50Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501"
+  },
+  {
+    "titolo": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
+    "data": "2026-12-17T05:37:17Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Blerida Banushi, Senior Research Officer, Boorn Centre, Bilya Marlee School of Indigenous Studies",
+    "link": "https://theconversation.com/aboriginal-mental-health-workers-bridge-a-gap-in-a-fragmented-system-heres-how-294460"
+  },
+  {
+    "titolo": "The UN can’t agree on a new secretary-general. What happens now?",
+    "data": "2026-12-17T05:08:52Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Ramesh Thakur, Professor of International Relations, Australian National University",
+    "link": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357"
   },
   {
     "titolo": "Why are cats so revered in Islam?",
@@ -903,32 +1071,32 @@
     "link": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861"
   },
   {
-    "titolo": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
-    "data": "2026-12-16T19:10:42Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Rebecca Davies, Senior Lecturer, Centre for Astrophysics and Supercomputing, Swinburne University of Technology",
-    "link": "https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254"
+    "titolo": "Where Spain’s new government will hold – and where it will fracture",
+    "data": "2026-12-17T11:42:09Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Simon Toubeau, Associate Professor, School of Politics and International Relations, University of Nottingham",
+    "link": "https://theconversation.com/where-spains-new-government-will-hold-and-where-it-will-fracture-280208"
   },
   {
-    "titolo": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
-    "data": "2026-12-16T19:10:28Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Xanthe Weston, Associate Professor of Domestic and Family Violence, Queensland Centre for Domestic and Family Violence Research, CQUniversity Australia",
-    "link": "https://theconversation.com/who-the-hell-is-hamish-paints-the-picture-of-a-con-man-and-lovable-rogue-lets-call-it-what-it-is-domestic-violence-298870"
+    "titolo": "History in the new curriculum – more diversity but no requirement to teach about women",
+    "data": "2026-12-17T11:39:38Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Natasha R. Hodgson, Director of the Centre for History Heritage and Memory Studies; Associate Professor in History, Nottingham Trent University",
+    "link": "https://theconversation.com/history-in-the-new-curriculum-more-diversity-but-no-requirement-to-teach-about-women-298530"
   },
   {
-    "titolo": "How does endometriosis affect fertility?",
-    "data": "2026-12-16T19:10:16Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Jennifer Alphonse, Senior Lecturer, Sonography and Research, CQUniversity Australia",
-    "link": "https://theconversation.com/how-does-endometriosis-affect-fertility-296914"
+    "titolo": "How to build a perfect sturdy gingerbread house – according to an architect",
+    "data": "2026-12-17T11:39:18Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Najla Mansour, Senior Lecturer, Faculty of Creative & Cultural Industries, School of Architecture, Art and Design, University of Portsmouth",
+    "link": "https://theconversation.com/how-to-build-a-perfect-sturdy-gingerbread-house-according-to-an-architect-299122"
   },
   {
-    "titolo": "An El Niño summer can bring extreme heat, fires and energy outages. Are you prepared?",
-    "data": "2026-12-16T19:10:04Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Zahra Shahhoseini, Lecturer in  Disaster Resilience Infrastructure, RMIT University",
-    "link": "https://theconversation.com/an-el-nino-summer-can-bring-extreme-heat-fires-and-energy-outages-are-you-prepared-297239"
+    "titolo": "The ten best albums of 2026 – according to music experts",
+    "data": "2026-12-17T11:00:03Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Matt Grimes, Course Co-Director BA (Hons) Music Business; Senior Lecturer in Music Industries and Radio, Birmingham City University",
+    "link": "https://theconversation.com/the-ten-best-albums-of-2026-according-to-music-experts-296618"
   },
   {
     "titolo": "Everyone will have to pay for the BBC – but can it really become a broadcaster for all?",
@@ -971,34 +1139,6 @@
     "fonte": "The Conversation – Articles (UK)",
     "autore": "Pinar Dinc, Associate Professor of Political Science, Department of Political Science and Researcher, Centre for Advanced Middle Eastern Studies, Lund University",
     "link": "https://theconversation.com/two-years-after-the-fall-of-assad-many-of-syrias-wounds-remain-unhealed-298653"
-  },
-  {
-    "titolo": "Christmas lights could be turned down and used differently to help protect night skies",
-    "data": "2026-12-16T13:54:14Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Nick Dunn, Professor of Architecture and Urbanism, Manchester Metropolitan University",
-    "link": "https://theconversation.com/christmas-lights-could-be-turned-down-and-used-differently-to-help-protect-night-skies-298413"
-  },
-  {
-    "titolo": "Why the UK can’t afford to lose the BBC",
-    "data": "2026-12-16T13:52:51Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Andy Miah, Chair in Science Communication & Future Media, University of Salford",
-    "link": "https://theconversation.com/why-the-uk-cant-afford-to-lose-the-bbc-298785"
-  },
-  {
-    "titolo": "Where’s AI heading in 2027? The trends that may shape the year ahead",
-    "data": "2026-12-16T13:05:29Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Simon Thorne, Senior Lecturer in Computing and ​Information Systems, Cardiff Metropolitan University",
-    "link": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616"
-  },
-  {
-    "titolo": "The quantum internet is coming – here’s what it will do and why we need it",
-    "data": "2026-12-16T13:04:24Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University",
-    "link": "https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645"
   },
   {
     "titolo": "Christmas lights could be turned down and used differently to help protect night skies",
@@ -1281,74 +1421,74 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
-    "titolo": "The UN can’t agree on a new secretary-general. What happens now?",
-    "data": "2026-12-17T05:08:52Z",
+    "titolo": "Where Spain’s new government will hold – and where it will fracture",
+    "data": "2026-12-17T11:42:09Z",
     "fonte": "English – The Conversation",
-    "autore": "Ramesh Thakur, Professor of International Relations, Australian National University",
-    "link": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357"
+    "autore": "Simon Toubeau, Associate Professor, School of Politics and International Relations, University of Nottingham",
+    "link": "https://theconversation.com/where-spains-new-government-will-hold-and-where-it-will-fracture-280208"
   },
   {
-    "titolo": "Why are cats so revered in Islam?",
-    "data": "2026-12-17T03:56:30Z",
+    "titolo": "History in the new curriculum – more diversity but no requirement to teach about women",
+    "data": "2026-12-17T11:39:38Z",
     "fonte": "English – The Conversation",
-    "autore": "Mehmet Ozalp, Professor of Islamic Studies, Head of School, The Centre for Islamic Studies and Civilisation, Charles Sturt University",
-    "link": "https://theconversation.com/why-are-cats-so-revered-in-islam-298370"
+    "autore": "Natasha R. Hodgson, Director of the Centre for History Heritage and Memory Studies; Associate Professor in History, Nottingham Trent University",
+    "link": "https://theconversation.com/history-in-the-new-curriculum-more-diversity-but-no-requirement-to-teach-about-women-298530"
   },
   {
-    "titolo": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
-    "data": "2026-12-17T01:56:11Z",
+    "titolo": "How to build a perfect sturdy gingerbread house – according to an architect",
+    "data": "2026-12-17T11:39:18Z",
     "fonte": "English – The Conversation",
-    "autore": "Deven Desai, Professor of Business Law and Ethics; Associate Director for Law, Policy, and Ethics at the Machine Learning Center, Georgia Institute of Technology",
-    "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348"
+    "autore": "Najla Mansour, Senior Lecturer, Faculty of Creative & Cultural Industries, School of Architecture, Art and Design, University of Portsmouth",
+    "link": "https://theconversation.com/how-to-build-a-perfect-sturdy-gingerbread-house-according-to-an-architect-299122"
   },
   {
-    "titolo": "In an experiment, an AI model produced 52 citations. Only two were real",
-    "data": "2026-12-17T00:44:16Z",
+    "titolo": "The ten best albums of 2026 – according to music experts",
+    "data": "2026-12-17T11:00:03Z",
     "fonte": "English – The Conversation",
-    "autore": "Michael Borck, Lecturer, School of Marketing and Management, Curtin University",
-    "link": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745"
+    "autore": "Matt Grimes, Course Co-Director BA (Hons) Music Business; Senior Lecturer in Music Industries and Radio, Birmingham City University",
+    "link": "https://theconversation.com/the-ten-best-albums-of-2026-according-to-music-experts-296618"
   },
   {
-    "titolo": "How the burning of Black churches shaped the laws meant to protect American mosques today",
-    "data": "2026-12-16T23:37:16Z",
+    "titolo": "Labelling AI-generated content is our best defence against disinformation. Here’s why",
+    "data": "2026-12-17T09:50:21Z",
     "fonte": "English – The Conversation",
-    "autore": "Asma Uddin, Assistant Professor of Law, Michigan State University; Institute for Humane Studies",
-    "link": "https://theconversation.com/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today-299227"
+    "autore": "Madalina Botan, Jean Monnet Fellow, European University Institute",
+    "link": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725"
   },
   {
-    "titolo": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
-    "data": "2026-12-16T23:26:11Z",
+    "titolo": "Trap Feijóo and ‘Big Zohran’: politicians are learning to embrace the memes meant to mock them",
+    "data": "2026-12-17T09:35:37Z",
     "fonte": "English – The Conversation",
-    "autore": "Rebecca Holt, Research Fellow, School of Linguistics and Human Communication, Macquarie University",
-    "link": "https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818"
+    "autore": "Martin Echeverria, Professor of Political Communication, Benemérita Universidad Autónoma de Puebla",
+    "link": "https://theconversation.com/trap-feijoo-and-big-zohran-politicians-are-learning-to-embrace-the-memes-meant-to-mock-them-299158"
   },
   {
-    "titolo": "NZ companies have big climate ambitions. How many match what science demands?",
-    "data": "2026-12-16T22:36:10Z",
+    "titolo": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
+    "data": "2026-12-17T07:34:20Z",
     "fonte": "English – The Conversation",
-    "autore": "Hang Pham, Lecturer, School of Accounting and Commercial Law, Te Herenga Waka — Victoria University of Wellington",
-    "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965"
+    "autore": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne",
+    "link": "https://theconversation.com/victorian-upper-house-result-16-coalition-nine-one-nation-nine-greens-six-labor-299180"
   },
   {
-    "titolo": "14 writers collaborated on a new kind of climate story – here’s what they learned",
-    "data": "2026-12-16T22:12:07Z",
+    "titolo": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+    "data": "2026-12-17T06:36:50Z",
     "fonte": "English – The Conversation",
-    "autore": "Amy T Matthews, Associate Professor, Creative Writing, Flinders University",
-    "link": "https://theconversation.com/14-writers-collaborated-on-a-new-kind-of-climate-story-heres-what-they-learned-298850"
+    "autore": "Michelle Grattan, Professorial Fellow, University of Canberra",
+    "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501"
   },
   {
-    "titolo": "Does your dog love you most? What research says about how dogs bond with us",
-    "data": "2026-12-16T20:23:26Z",
+    "titolo": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
+    "data": "2026-12-17T05:37:17Z",
     "fonte": "English – The Conversation",
-    "autore": "Renata Roma, Research Associate - Pawsitive Connections Lab, University of Saskatchewan",
-    "link": "https://theconversation.com/does-your-dog-love-you-most-what-research-says-about-how-dogs-bond-with-us-298852"
+    "autore": "Blerida Banushi, Senior Research Officer, Boorn Centre, Bilya Marlee School of Indigenous Studies",
+    "link": "https://theconversation.com/aboriginal-mental-health-workers-bridge-a-gap-in-a-fragmented-system-heres-how-294460"
   },
   {
-    "titolo": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
-    "data": "2026-12-16T19:37:40Z",
+    "titolo": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+    "data": "2026-12-17T05:31:42Z",
     "fonte": "English – The Conversation",
-    "autore": "Yanliu Huang, Professor of Marketing, Drexel University",
-    "link": "https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366"
+    "autore": "Jean Nachega, Professor of  epidemiology, Stellenbosch University",
+    "link": "https://theconversation.com/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-their-lives-298639"
   },
   {
     "titolo": "Ce que la régulation de l’IA pourrait apprendre des industries les plus dangereuses du monde",
