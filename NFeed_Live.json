@@ -140,6 +140,20 @@
     "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003708"
   },
   {
+    "titolo": "A surviving beta cell subpopulation enriched in patients with T1D",
+    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "kevan.herold@yale.edu (Zuzuna Tobiasova)",
+    "link": "https://elifesciences.org/articles/112006"
+  },
+  {
+    "titolo": "A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks",
+    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "okazawa@ion.ac.cn (Zixuan Li)",
+    "link": "https://elifesciences.org/articles/111725"
+  },
+  {
     "titolo": "Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation",
     "data": "Wed, 16 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -152,20 +166,6 @@
     "fonte": "eLife: latest articles",
     "autore": "hongzb@a-star.edu.sg (Zebin Hong)",
     "link": "https://elifesciences.org/articles/110988"
-  },
-  {
-    "titolo": "A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks",
-    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "okazawa@ion.ac.cn (Zixuan Li)",
-    "link": "https://elifesciences.org/articles/111725"
-  },
-  {
-    "titolo": "A surviving beta cell subpopulation enriched in patients with T1D",
-    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "kevan.herold@yale.edu (Zuzuna Tobiasova)",
-    "link": "https://elifesciences.org/articles/112006"
   },
   {
     "titolo": "The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring",
@@ -280,144 +280,74 @@
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
   },
   {
-    "titolo": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, Xuesong Shen, Liyuan Jiang, Ming Kong",
-    "link": "https://arxiv.org/abs/2612.22966"
-  },
-  {
-    "titolo": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Anirudh Khatry, Calvin Smith, Greg Durrett, Isil Dillig, Graham Neubig",
-    "link": "https://arxiv.org/abs/2612.22969"
-  },
-  {
-    "titolo": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Luyang Si, Dongsheng Ma, Zhixiong Han, Leyi Pan, Lijie Wen",
-    "link": "https://arxiv.org/abs/2612.22981"
-  },
-  {
-    "titolo": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Huan Sun, Zhongyu Huang, Chaozhou Li, Zhekai Chen, Youbang Sun, ChaoChao Lu, Xia Hu",
-    "link": "https://arxiv.org/abs/2612.22994"
-  },
-  {
-    "titolo": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Connor Dilgren, Sarah Wiegreffe",
-    "link": "https://arxiv.org/abs/2612.22997"
-  },
-  {
-    "titolo": "Contractible Industrial AI: Evidence and Conditional Adoption",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Yu Zhang",
-    "link": "https://arxiv.org/abs/2612.23011"
-  },
-  {
-    "titolo": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Hanyang Jiang, Changkun Guan, Miao Li, Danlin Li, Sikai Cheng, Pascal Van Hentenryck, Russell Bent",
-    "link": "https://arxiv.org/abs/2612.23020"
-  },
-  {
-    "titolo": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Raza Imam, Dwarikanath Mahapatra, Mohammad Yaqub",
-    "link": "https://arxiv.org/abs/2612.23041"
-  },
-  {
-    "titolo": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Deepak Babu Piskala",
-    "link": "https://arxiv.org/abs/2612.23085"
-  },
-  {
-    "titolo": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
-    "data": "Wed, 16 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Yitian Sun, Yuxiao Li",
-    "link": "https://arxiv.org/abs/2612.23123"
-  },
-  {
-    "titolo": "A foundation model of visual brain activity across modalities and species",
-    "data": "2026-12-15T17:16:45Z",
+    "titolo": "Are we aligned yet?",
+    "data": "2026-12-16T18:00:29Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Xiaoxuan Jia",
-    "link": "https://arxiv.org/abs/2612.24909v1"
+    "autore": "Jie Mei",
+    "link": "https://arxiv.org/abs/2612.27075v1"
   },
   {
-    "titolo": "How recurrent networks learn from many patterns: a forward-backward dynamical mean-field theory",
-    "data": "2026-12-15T16:43:23Z",
+    "titolo": "Human brain maps shape psychological response profiles in LLMs",
+    "data": "2026-12-16T16:44:32Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Alessandro Ingrosso",
-    "link": "https://arxiv.org/abs/2612.24853v1"
+    "autore": "Raymond J. Dolan",
+    "link": "https://arxiv.org/abs/2612.26929v1"
   },
   {
-    "titolo": "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation",
-    "data": "2026-12-15T15:53:07Z",
+    "titolo": "Learning to forecast time series independently of the observer",
+    "data": "2026-12-16T15:05:41Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Yueming Wang",
-    "link": "https://arxiv.org/abs/2612.24729v1"
+    "autore": "Adam Gosztolai",
+    "link": "https://arxiv.org/abs/2612.26736v1"
   },
   {
-    "titolo": "Developmental Reorganization of Neuronal Activity from One-Mode to Many-Mode Criticality",
-    "data": "2026-12-15T10:44:30Z",
+    "titolo": "Direction and speed selectivity properties for spatio-temporal receptive fields according to the generalized Gaussian derivative model for visual receptive fields",
+    "data": "2025-11-11T10:59:48Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Serena Di Santo",
-    "link": "https://arxiv.org/abs/2612.24200v1"
+    "autore": "Tony Lindeberg",
+    "link": "https://arxiv.org/abs/2511.08101v6"
   },
   {
-    "titolo": "GLIMPSE: Representations of gaze and pupil size for decoding and predicting behaviour and individual differences",
-    "data": "2026-12-14T13:16:33Z",
+    "titolo": "When does an integrated system have a feedforward twin? Noise, size and the location of integration in integrated information theory",
+    "data": "2026-12-16T12:14:12Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Tomer Fekete",
-    "link": "https://arxiv.org/abs/2612.22218v2"
+    "autore": "Fernando Soler-Toscano",
+    "link": "https://arxiv.org/abs/2612.26452v1"
   },
   {
-    "titolo": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
-    "data": "2026-12-15T09:27:48Z",
+    "titolo": "Spike Train Spotting: a novel method to infer synaptic connectivity in brain organoids",
+    "data": "2026-12-16T09:55:49Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Helle Bogetofte",
-    "link": "https://arxiv.org/abs/2612.24080v1"
+    "autore": "Patricia Reynaud-Bouret",
+    "link": "https://arxiv.org/abs/2612.26256v1"
   },
   {
-    "titolo": "The Quantification Horizon Theory of Consciousness",
-    "data": "2017-04-04T18:32:58Z",
+    "titolo": "ForceMixer: Interaction-Regulated Token Mixing for Redundant Multi-Channel Time Series",
+    "data": "2026-12-16T06:18:54Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "T. R. Le",
-    "link": "https://arxiv.org/abs/1704.01148v14"
+    "autore": "Yuting Li",
+    "link": "https://arxiv.org/abs/2612.25973v1"
   },
   {
-    "titolo": "A simple origin for diverse scaling laws in neural activity",
-    "data": "2026-12-15T00:52:45Z",
+    "titolo": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+    "data": "2026-12-16T05:51:43Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Audrey Sederberg",
-    "link": "https://arxiv.org/abs/2612.23510v1"
+    "autore": "Tatsuo S. Okubo",
+    "link": "https://arxiv.org/abs/2612.25948v1"
   },
   {
-    "titolo": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
-    "data": "2026-12-05T05:00:47Z",
+    "titolo": "Analysis of Evolving Cortical Neuronal Networks Using Visual Informatics",
+    "data": "2025-02-28T09:02:23Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Xuanyu Yang",
-    "link": "https://arxiv.org/abs/2612.08577v3"
+    "autore": "David Saad",
+    "link": "https://arxiv.org/abs/2502.20862v3"
   },
   {
-    "titolo": "The brain learns building topology before it knows the building",
-    "data": "2026-12-14T20:53:27Z",
+    "titolo": "An information budget for neural decoding",
+    "data": "2026-12-15T21:58:41Z",
     "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Arian Ashourvan",
-    "link": "https://arxiv.org/abs/2612.23308v1"
+    "autore": "Michael X Cohen",
+    "link": "https://arxiv.org/abs/2612.25541v1"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
@@ -861,6 +791,13 @@
     "link": "https://theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818"
   },
   {
+    "titolo": "Why are cats so revered in Islam?",
+    "data": "2026-12-17T03:56:30Z",
+    "fonte": "Politics + Society – The Conversation",
+    "autore": "Mehmet Ozalp, Professor of Islamic Studies, Head of School, The Centre for Islamic Studies and Civilisation, Charles Sturt University",
+    "link": "https://theconversation.com/why-are-cats-so-revered-in-islam-298370"
+  },
+  {
     "titolo": "There’s been a 30% jump in Australians with jobs getting help for homelessness. Why is this happening?",
     "data": "2026-12-16T19:09:35Z",
     "fonte": "Politics + Society – The Conversation",
@@ -924,11 +861,25 @@
     "link": "https://theconversation.com/coalition-wins-74-of-88-lower-house-seats-at-victorian-election-with-just-three-for-labor-298862"
   },
   {
-    "titolo": "Jewish Australians experienced a torrent of hate after Bondi. This is what’s needed to heal the nation",
-    "data": "2026-12-13T18:42:52Z",
-    "fonte": "Politics + Society – The Conversation",
-    "autore": "David Slucki, Loti Smorgon Associate Professor in Contemporary Jewish Life and Culture, Monash University",
-    "link": "https://theconversation.com/jewish-australians-experienced-a-torrent-of-hate-after-bondi-this-is-whats-needed-to-heal-the-nation-297645"
+    "titolo": "Why are cats so revered in Islam?",
+    "data": "2026-12-17T03:56:30Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Mehmet Ozalp, Professor of Islamic Studies, Head of School, The Centre for Islamic Studies and Civilisation, Charles Sturt University",
+    "link": "https://theconversation.com/why-are-cats-so-revered-in-islam-298370"
+  },
+  {
+    "titolo": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "data": "2026-12-17T00:44:16Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Michael Borck, Lecturer, School of Marketing and Management, Curtin University",
+    "link": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745"
+  },
+  {
+    "titolo": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
+    "data": "2026-12-16T23:26:11Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Rebecca Holt, Research Fellow, School of Linguistics and Human Communication, Macquarie University",
+    "link": "https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818"
   },
   {
     "titolo": "NZ companies have big climate ambitions. How many match what science demands?",
@@ -978,27 +929,6 @@
     "fonte": "Home – The Conversation",
     "autore": "Zahra Shahhoseini, Lecturer in  Disaster Resilience Infrastructure, RMIT University",
     "link": "https://theconversation.com/an-el-nino-summer-can-bring-extreme-heat-fires-and-energy-outages-are-you-prepared-297239"
-  },
-  {
-    "titolo": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
-    "data": "2026-12-16T19:09:48Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Philip Seddon, Professor of Wildlife Management, University of Otago",
-    "link": "https://theconversation.com/theres-no-way-to-de-extinct-lost-species-and-it-distracts-from-the-urgency-of-saving-living-ones-298340"
-  },
-  {
-    "titolo": "There’s been a 30% jump in Australians with jobs getting help for homelessness. Why is this happening?",
-    "data": "2026-12-16T19:09:35Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Hal Pawson, Emeritus Professor of Housing, UNSW",
-    "link": "https://theconversation.com/theres-been-a-30-jump-in-australians-with-jobs-getting-help-for-homelessness-why-is-this-happening-298492"
-  },
-  {
-    "titolo": "Australia has lost more than 120 local news outlets since COVID. Here’s why that matters",
-    "data": "2026-12-16T19:09:25Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Gary Dickson, PhD Student, University of Canberra",
-    "link": "https://theconversation.com/australia-has-lost-more-than-120-local-news-outlets-since-covid-heres-why-that-matters-296471"
   },
   {
     "titolo": "Everyone will have to pay for the BBC – but can it really become a broadcaster for all?",
@@ -1211,6 +1141,20 @@
     "link": "https://theconversation.com/heatwaves-cause-billions-in-economic-damage-much-of-it-out-of-sight-298406"
   },
   {
+    "titolo": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+    "data": "2026-12-17T01:56:11Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Deven Desai, Professor of Business Law and Ethics; Associate Director for Law, Policy, and Ethics at the Machine Learning Center, Georgia Institute of Technology",
+    "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348"
+  },
+  {
+    "titolo": "How the burning of Black churches shaped the laws meant to protect American mosques today",
+    "data": "2026-12-16T23:37:16Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Asma Uddin, Assistant Professor of Law, Michigan State University; Institute for Humane Studies",
+    "link": "https://theconversation.com/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today-299227"
+  },
+  {
     "titolo": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
     "data": "2026-12-16T19:37:40Z",
     "fonte": "The Conversation – Articles (US)",
@@ -1265,20 +1209,6 @@
     "fonte": "The Conversation – Articles (US)",
     "autore": "Pete Johnston, Senior Specialist in Film, Michigan State University",
     "link": "https://theconversation.com/battle-rappers-old-school-gangsters-and-a-famous-reindeer-3-films-that-portray-michigan-life-298443"
-  },
-  {
-    "titolo": "Merriam-Webster’s word of the year gets at a strange human habit – seeing agency where it doesn’t exist",
-    "data": "2026-12-16T13:41:39Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Roger J. Kreuz, Associate Dean and Feinstone Interdisciplinary Research Professor​, University of Memphis",
-    "link": "https://theconversation.com/merriam-websters-word-of-the-year-gets-at-a-strange-human-habit-seeing-agency-where-it-doesnt-exist-299162"
-  },
-  {
-    "titolo": "Church leaders are setting limits on AI use and prioritizing human connections, study finds",
-    "data": "2026-12-16T13:41:26Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Pauline Hope Cheong, President's Professor of Human Communication and Communication Technologies, Arizona State University",
-    "link": "https://theconversation.com/church-leaders-are-setting-limits-on-ai-use-and-prioritizing-human-connections-study-finds-296561"
   },
   {
     "titolo": "World Cup 2026 quiz",
@@ -1351,6 +1281,34 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
+    "titolo": "The UN can’t agree on a new secretary-general. What happens now?",
+    "data": "2026-12-17T05:08:52Z",
+    "fonte": "English – The Conversation",
+    "autore": "Ramesh Thakur, Professor of International Relations, Australian National University",
+    "link": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357"
+  },
+  {
+    "titolo": "Why are cats so revered in Islam?",
+    "data": "2026-12-17T03:56:30Z",
+    "fonte": "English – The Conversation",
+    "autore": "Mehmet Ozalp, Professor of Islamic Studies, Head of School, The Centre for Islamic Studies and Civilisation, Charles Sturt University",
+    "link": "https://theconversation.com/why-are-cats-so-revered-in-islam-298370"
+  },
+  {
+    "titolo": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+    "data": "2026-12-17T01:56:11Z",
+    "fonte": "English – The Conversation",
+    "autore": "Deven Desai, Professor of Business Law and Ethics; Associate Director for Law, Policy, and Ethics at the Machine Learning Center, Georgia Institute of Technology",
+    "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348"
+  },
+  {
+    "titolo": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "data": "2026-12-17T00:44:16Z",
+    "fonte": "English – The Conversation",
+    "autore": "Michael Borck, Lecturer, School of Marketing and Management, Curtin University",
+    "link": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745"
+  },
+  {
     "titolo": "How the burning of Black churches shaped the laws meant to protect American mosques today",
     "data": "2026-12-16T23:37:16Z",
     "fonte": "English – The Conversation",
@@ -1391,34 +1349,6 @@
     "fonte": "English – The Conversation",
     "autore": "Yanliu Huang, Professor of Marketing, Drexel University",
     "link": "https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366"
-  },
-  {
-    "titolo": "When it comes to hiring Indigenous faculty at Canadian universities, one word doesn’t fit all",
-    "data": "2026-12-16T19:31:42Z",
-    "fonte": "English – The Conversation",
-    "autore": "Michelle Kennedy, Assistant Professor, Indigenous Education, McGill University",
-    "link": "https://theconversation.com/when-it-comes-to-hiring-indigenous-faculty-at-canadian-universities-one-word-doesnt-fit-all-298095"
-  },
-  {
-    "titolo": "‘The tone of a robot’: what early childhood educators think about using AI",
-    "data": "2026-12-16T19:10:53Z",
-    "fonte": "English – The Conversation",
-    "autore": "Holly Tootell, Senior Lecturer, STEM Education, University of Canberra",
-    "link": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861"
-  },
-  {
-    "titolo": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
-    "data": "2026-12-16T19:10:42Z",
-    "fonte": "English – The Conversation",
-    "autore": "Rebecca Davies, Senior Lecturer, Centre for Astrophysics and Supercomputing, Swinburne University of Technology",
-    "link": "https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254"
-  },
-  {
-    "titolo": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
-    "data": "2026-12-16T19:10:28Z",
-    "fonte": "English – The Conversation",
-    "autore": "Xanthe Weston, Associate Professor of Domestic and Family Violence, Queensland Centre for Domestic and Family Violence Research, CQUniversity Australia",
-    "link": "https://theconversation.com/who-the-hell-is-hamish-paints-the-picture-of-a-con-man-and-lovable-rogue-lets-call-it-what-it-is-domestic-violence-298870"
   },
   {
     "titolo": "Ce que la régulation de l’IA pourrait apprendre des industries les plus dangereuses du monde",
