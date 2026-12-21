@@ -154,6 +154,20 @@
     "link": "https://elifesciences.org/articles/112525"
   },
   {
+    "titolo": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development",
+    "data": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "Dimitris.Placantonakis@nyulangone.org (Timothee Lionnet)",
+    "link": "https://elifesciences.org/articles/110525"
+  },
+  {
+    "titolo": "Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in <i>Drosophila</i>",
+    "data": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "Anonimo",
+    "link": "https://elifesciences.org/articles/114001"
+  },
+  {
     "titolo": "Potential role of nuclear pore proteins in intercellular transport via plasmodesmata",
     "data": "Thu, 17 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -168,18 +182,11 @@
     "link": "https://elifesciences.org/articles/109080"
   },
   {
-    "titolo": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development",
-    "data": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "titolo": "Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation",
+    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "Dimitris.Placantonakis@nyulangone.org (Timothee Lionnet)",
-    "link": "https://elifesciences.org/articles/110525"
-  },
-  {
-    "titolo": "Correction: High-fat diet enhances starvation-induced hyperactivity via sensitizing hunger-sensing neurons in <i>Drosophila</i>",
-    "data": "Thu, 17 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "Anonimo",
-    "link": "https://elifesciences.org/articles/114001"
+    "autore": "yulongli@pku.edu.cn (Yulong Li)",
+    "link": "https://elifesciences.org/articles/111113"
   },
   {
     "titolo": "A surviving beta cell subpopulation enriched in patients with T1D",
@@ -201,13 +208,6 @@
     "fonte": "eLife: latest articles",
     "autore": "hongzb@a-star.edu.sg (Zebin Hong)",
     "link": "https://elifesciences.org/articles/110988"
-  },
-  {
-    "titolo": "Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation",
-    "data": "Wed, 16 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "yulongli@pku.edu.cn (Yulong Li)",
-    "link": "https://elifesciences.org/articles/111113"
   },
   {
     "titolo": "Skin conditions and symptoms  -- EMBASE via embase.com",
@@ -278,6 +278,76 @@
     "fonte": "PubMed Search Strategies",
     "autore": "Cindy Schmidt, M.D., M.L.S. (noreply@blogger.com)",
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
+  },
+  {
+    "titolo": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus",
+    "link": "https://arxiv.org/abs/2612.29581"
+  },
+  {
+    "titolo": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions",
+    "link": "https://arxiv.org/abs/2612.29645"
+  },
+  {
+    "titolo": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "T. J. Barton",
+    "link": "https://arxiv.org/abs/2612.29654"
+  },
+  {
+    "titolo": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Elijah N. Boardman",
+    "link": "https://arxiv.org/abs/2612.29685"
+  },
+  {
+    "titolo": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom",
+    "link": "https://arxiv.org/abs/2612.29693"
+  },
+  {
+    "titolo": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Ricardo Santana, Ekaterina Torubarova, Julia Udden, Andre Pereira",
+    "link": "https://arxiv.org/abs/2612.29697"
+  },
+  {
+    "titolo": "Encoding Move Recommendations using Hanabi Hints",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Yongtai Wan",
+    "link": "https://arxiv.org/abs/2612.29698"
+  },
+  {
+    "titolo": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Pascal Nsunba Kanuayi, Jean Frederic Isingizwe Nturambirwe, Clement Nthambazale Nyirenda",
+    "link": "https://arxiv.org/abs/2612.29743"
+  },
+  {
+    "titolo": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
+    "link": "https://arxiv.org/abs/2612.29747"
+  },
+  {
+    "titolo": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
+    "link": "https://arxiv.org/abs/2612.29759"
   },
   {
     "titolo": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
@@ -511,6 +581,27 @@
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023"
   },
   {
+    "titolo": "Middle Powers Are Hedging Against the US",
+    "data": "Mon, 21 Dec 2026 12:41:54 GMT",
+    "fonte": "Project Syndicate",
+    "autore": "Brahma Chellaney",
+    "link": "https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+  },
+  {
+    "titolo": "The Specter of Revolt Is Haunting the World’s Old Guard",
+    "data": "Mon, 21 Dec 2026 11:44:15 GMT",
+    "fonte": "Project Syndicate",
+    "autore": "Nina L. Khrushcheva",
+    "link": "https://www.project-syndicate.org/commentary/recent-wave-of-youth-led-protests-carries-a-stark-lesson-for-vladimir-putin-by-nina-l-khrushcheva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+  },
+  {
+    "titolo": "How Hyperscalers Could Help Cut Methane Emissions",
+    "data": "Mon, 21 Dec 2026 10:03:23 GMT",
+    "fonte": "Project Syndicate",
+    "autore": "Georges Tijbosch",
+    "link": "https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+  },
+  {
     "titolo": "The AI Winter Is Already Here",
     "data": "Fri, 18 Dec 2026 16:44:30 GMT",
     "fonte": "Project Syndicate",
@@ -558,27 +649,6 @@
     "fonte": "Project Syndicate",
     "autore": "Jayati Ghosh",
     "link": "https://www.project-syndicate.org/commentary/trump-has-less-leverage-over-his-trading-partners-than-they-think-by-jayati-ghosh-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
-  },
-  {
-    "titolo": "The Real Choices in Britain’s Ten-Year Plan",
-    "data": "Thu, 17 Dec 2026 17:11:58 GMT",
-    "fonte": "Project Syndicate",
-    "autore": "Mariana Mazzucato",
-    "link": "https://www.project-syndicate.org/commentary/fiscal-false-choice-threatening-public-investment-and-policies-to-shape-economy-by-mariana-mazzucato-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
-  },
-  {
-    "titolo": "Kenya Should Be Europe’s Next Clean Trade Partner",
-    "data": "Thu, 17 Dec 2026 16:01:00 GMT",
-    "fonte": "Project Syndicate",
-    "autore": "Janet N. Macharia",
-    "link": "https://www.project-syndicate.org/commentary/what-a-clean-trade-partnership-with-european-union-could-do-for-kenya-by-janet-n-macharia-and-piyush-verma-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
-  },
-  {
-    "titolo": "The Development Bank Europe Needs",
-    "data": "Thu, 17 Dec 2026 15:26:40 GMT",
-    "fonte": "Project Syndicate",
-    "autore": "Giulio Boccaletti",
-    "link": "https://www.project-syndicate.org/commentary/eib-can-catalyze-europe-economic-transformation-by-giulio-boccaletti-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
   },
   {
     "titolo": "Climate Change and the Environment",
@@ -1001,6 +1071,55 @@
     "link": "https://theconversation.com/the-antisemitism-royal-commission-needed-to-answer-6-key-questions-did-it-298348"
   },
   {
+    "titolo": "‘Tis the season to 'Be Ready’: why Christmas is Britain’s biggest prepping exercise",
+    "data": "2026-12-21T13:18:51Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Katy Kerrane, Senior Lecturer in Marketing, University of Liverpool",
+    "link": "https://theconversation.com/tis-the-season-to-be-ready-why-christmas-is-britains-biggest-prepping-exercise-298389"
+  },
+  {
+    "titolo": "Genes might determine which diet is best for your brain",
+    "data": "2026-12-21T10:44:44Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Jakob Norgren, PhD, Postdoctoral Researcher",
+    "link": "https://theconversation.com/genes-might-determine-which-diet-is-best-for-your-brain-299142"
+  },
+  {
+    "titolo": "Are these four popular new year resolutions good for the planet? An expert worked it out",
+    "data": "2026-12-21T10:42:37Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Stuart Walker, Research Fellow in Sustainabilty Assessment, University of Sheffield",
+    "link": "https://theconversation.com/are-these-four-popular-new-year-resolutions-good-for-the-planet-an-expert-worked-it-out-297766"
+  },
+  {
+    "titolo": "The NHS faces a winter crisis — so why does A&E demand fall on Christmas Day?",
+    "data": "2026-12-21T10:42:06Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Joan Madia, Lecturer in Health Economics, King's College London",
+    "link": "https://theconversation.com/the-nhs-faces-a-winter-crisis-so-why-does-aande-demand-fall-on-christmas-day-298680"
+  },
+  {
+    "titolo": "Europe is failing in its bid for independence from US",
+    "data": "2026-12-21T10:40:07Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Samuel Rogers, Marie Skłodowska-Curie Postdoctoral Fellow (ERA), Prague University of Economics and Business; The Open University",
+    "link": "https://theconversation.com/europe-is-failing-in-its-bid-for-independence-from-us-298896"
+  },
+  {
+    "titolo": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside",
+    "data": "2026-12-21T10:38:55Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Jack Shelbourn, Senior Lecturer and Director of Photography, University of Lincoln",
+    "link": "https://theconversation.com/david-attenborough-is-on-the-cover-of-the-bbc-white-paper-but-climate-change-isnt-inside-299410"
+  },
+  {
+    "titolo": "Four ways to make Christmas more welcoming for autistic people",
+    "data": "2026-12-21T10:38:33Z",
+    "fonte": "The Conversation – Articles (UK)",
+    "autore": "Chris Knifton, Associate Professor, Neurocognitive and Neurodevelopmental Education, De Montfort University",
+    "link": "https://theconversation.com/four-ways-to-make-christmas-more-welcoming-for-autistic-people-299328"
+  },
+  {
     "titolo": "Forget the Odyssey – follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
     "data": "2026-12-18T16:39:39Z",
     "fonte": "The Conversation – Articles (UK)",
@@ -1020,55 +1139,6 @@
     "fonte": "The Conversation – Articles (UK)",
     "autore": "Joan Chang, Senior Lecturer, Research, Division of Molecular and Cellular Function, University of Manchester",
     "link": "https://theconversation.com/sugar-and-collagen-the-chemistry-of-ageing-294884"
-  },
-  {
-    "titolo": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
-    "data": "2026-12-18T15:27:52Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Anna-Sophie Maass, Lecturer in International Relations and Diplomacy, Lancaster University",
-    "link": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133"
-  },
-  {
-    "titolo": "Replacing the House of Lords with an elected senate could undermine Burnham’s ‘new politics’",
-    "data": "2026-12-18T15:25:58Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Oliver Booth, Lecturer, Department of Politics, University of Liverpool",
-    "link": "https://theconversation.com/replacing-the-house-of-lords-with-an-elected-senate-could-undermine-burnhams-new-politics-299411"
-  },
-  {
-    "titolo": "Opening champagne this Christmas? Beware the risk of serious eye injuries",
-    "data": "2026-12-18T15:25:39Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Andrew Lotery, Professor of Ophthalmology, University of Southampton",
-    "link": "https://theconversation.com/opening-champagne-this-christmas-beware-the-risk-of-serious-eye-injuries-299123"
-  },
-  {
-    "titolo": "One of the largest ocean fish is returning to British waters after decades – an expert explains why",
-    "data": "2026-12-18T15:25:05Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Samantha Garrard, Senior Interdisciplinary Researcher, Plymouth Marine Laboratory",
-    "link": "https://theconversation.com/one-of-the-largest-ocean-fish-is-returning-to-british-waters-after-decades-an-expert-explains-why-297709"
-  },
-  {
-    "titolo": "Andy Burnham’s ten-year plan needs the creative industries",
-    "data": "2026-12-18T14:25:25Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Bernard Hay, Director of Policy at the Creative Industries Policy and Evidence Centre, Newcastle University",
-    "link": "https://theconversation.com/andy-burnhams-ten-year-plan-needs-the-creative-industries-299452"
-  },
-  {
-    "titolo": "Welcome to the VR underworld: meet the headset holdouts who don’t care if you think the metaverse is dead",
-    "data": "2026-12-18T12:50:46Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Bianca Wright, Associate Professor and Curriculum Lead for Immersive Technologies, Coventry University",
-    "link": "https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670"
-  },
-  {
-    "titolo": "Dunesday: the epic cinematic face-off this Christmas sets up 2027 as the year of the franchise",
-    "data": "2026-12-18T12:46:43Z",
-    "fonte": "The Conversation – Articles (UK)",
-    "autore": "Roman Pavlyuchenko, Lecturer in Marketing, University of Bath",
-    "link": "https://theconversation.com/dunesday-the-epic-cinematic-face-off-this-christmas-sets-up-2027-as-the-year-of-the-franchise-299392"
   },
   {
     "titolo": "One of the largest ocean fish is returning to British waters after decades – an expert explains why",
@@ -1141,6 +1211,20 @@
     "link": "https://theconversation.com/why-christmas-veg-need-new-genes-297702"
   },
   {
+    "titolo": "Are these four popular new year resolutions good for the planet? An expert worked it out",
+    "data": "2026-12-21T10:42:37Z",
+    "fonte": "Environment – The Conversation",
+    "autore": "Stuart Walker, Research Fellow in Sustainabilty Assessment, University of Sheffield",
+    "link": "https://theconversation.com/are-these-four-popular-new-year-resolutions-good-for-the-planet-an-expert-worked-it-out-297766"
+  },
+  {
+    "titolo": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside",
+    "data": "2026-12-21T10:38:55Z",
+    "fonte": "Environment – The Conversation",
+    "autore": "Jack Shelbourn, Senior Lecturer and Director of Photography, University of Lincoln",
+    "link": "https://theconversation.com/david-attenborough-is-on-the-cover-of-the-bbc-white-paper-but-climate-change-isnt-inside-299410"
+  },
+  {
     "titolo": "One of the largest ocean fish is returning to British waters after decades – an expert explains why",
     "data": "2026-12-18T15:25:05Z",
     "fonte": "Environment – The Conversation",
@@ -1197,18 +1281,39 @@
     "link": "https://theconversation.com/trophy-hunting-is-legal-in-at-least-129-countries-and-territories-heres-what-we-know-about-its-impact-on-wildlife-299004"
   },
   {
-    "titolo": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
-    "data": "2026-12-10T15:25:50Z",
-    "fonte": "Environment – The Conversation",
-    "autore": "James Weldon, Postdoctoral Fellow, Human Geography, Cardiff University",
-    "link": "https://theconversation.com/how-long-does-it-take-for-a-tree-to-become-native-nature-restoration-in-devon-pushes-boundaries-296761"
+    "titolo": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
+    "data": "2026-12-21T14:32:20Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Jud Ready, Principal Research Engineer in Materials Science and Engineering, Georgia Institute of Technology",
+    "link": "https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634"
   },
   {
-    "titolo": "A natural health service: how national parks can improve health and wellbeing",
-    "data": "2026-12-10T15:19:38Z",
-    "fonte": "Environment – The Conversation",
-    "autore": "Sophie Brigstocke, Lecturer in Psychology, York St John University",
-    "link": "https://theconversation.com/a-natural-health-service-how-national-parks-can-improve-health-and-wellbeing-297557"
+    "titolo": "11 must-read books of 2026, curated by experts",
+    "data": "2026-12-21T14:25:52Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Adrienne Lavidor-Berman, Audience Development Manager, The Conversation",
+    "link": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103"
+  },
+  {
+    "titolo": "How congressional communication has become overwhelmingly partisan and dictated by party leadership",
+    "data": "2026-12-21T14:14:23Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "SoRelle Wyckoff Gaynor, Assistant Professor of Public Policy and Politics, University of Virginia",
+    "link": "https://theconversation.com/how-congressional-communication-has-become-overwhelmingly-partisan-and-dictated-by-party-leadership-297255"
+  },
+  {
+    "titolo": "No food is good or bad, but putting morality on the dinner table can be harmful for everyone’s health",
+    "data": "2026-12-21T14:11:18Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Andrea B. Goldschmidt, Associate Professor of Psychiatry, University of Pittsburgh",
+    "link": "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+  },
+  {
+    "titolo": "5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids",
+    "data": "2026-12-21T14:11:08Z",
+    "fonte": "The Conversation – Articles (US)",
+    "autore": "Kai Zhuang Shum, Assistant Professor of School Psychology, University of Tennessee",
+    "link": "https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496"
   },
   {
     "titolo": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
@@ -1244,41 +1349,6 @@
     "fonte": "The Conversation – Articles (US)",
     "autore": "Ruijie \"Rebecca\" Bian, Assistant Professor of Transportation Engineering, University of Maine",
     "link": "https://theconversation.com/after-iran-war-began-americans-sought-transportation-options-less-dependent-on-costly-gas-294004"
-  },
-  {
-    "titolo": "How wildland managers in US and Europe are adapting to a changing climate",
-    "data": "2026-12-18T13:32:26Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Caroline Bean, Faculty Affiliate, Franke College of Forestry and Conservation, University of Montana",
-    "link": "https://theconversation.com/how-wildland-managers-in-us-and-europe-are-adapting-to-a-changing-climate-293416"
-  },
-  {
-    "titolo": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer",
-    "data": "2026-12-18T13:32:18Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Shuang-Ye Wu, Professor of Geology and Environmental Geosciences, University of Dayton",
-    "link": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417"
-  },
-  {
-    "titolo": "Detroit said goodbye to 3 electronic music pioneers in 2026 – their lives reveal the community behind a global sound",
-    "data": "2026-12-18T13:32:09Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Carla Vecchiola, Lecturer in History, University of Michigan-Dearborn",
-    "link": "https://theconversation.com/detroit-said-goodbye-to-3-electronic-music-pioneers-in-2026-their-lives-reveal-the-community-behind-a-global-sound-299062"
-  },
-  {
-    "titolo": "A century before Netflix’s ‘The Body,’ Pentecostal women were among serpent handling’s fiercest defenders, even as church leaders turned against it",
-    "data": "2026-12-18T13:31:57Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Jamie Sarafan, Ph.D. Student in History, University of Colorado Boulder",
-    "link": "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693"
-  },
-  {
-    "titolo": "Experiences of racism are linked to depression and suicidal thoughts among Colorado teens",
-    "data": "2026-12-18T13:31:45Z",
-    "fonte": "The Conversation – Articles (US)",
-    "autore": "Erin Wright-Kelly, Assistant Professor of Public Health, University of Colorado Anschutz",
-    "link": "https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085"
   },
   {
     "titolo": "World Cup 2026 quiz",
@@ -1351,74 +1421,74 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
-    "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
-    "data": "2026-12-20T19:08:52Z",
+    "titolo": "A U.K. ‘rape gang’ report was found in the Milwaukee mosque gunman’s manifesto. Here’s why it matters",
+    "data": "2026-12-21T13:50:03Z",
     "fonte": "English – The Conversation",
-    "autore": "Melissa Lee, Senior Lecturer, School of Mathematics, Monash University",
-    "link": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094"
+    "autore": "Amarnath Amarasingam, Associate professor, school of religion, Queen's University, Ontario",
+    "link": "https://theconversation.com/a-u-k-rape-gang-report-was-found-in-the-milwaukee-mosque-gunmans-manifesto-heres-why-it-matters-299332"
   },
   {
-    "titolo": "Ever wondered, ‘am I a good parent?’ Here are 3 questions to ask instead",
-    "data": "2026-12-20T19:08:32Z",
+    "titolo": "‘Tis the season to 'Be Ready’: why Christmas is Britain’s biggest prepping exercise",
+    "data": "2026-12-21T13:18:51Z",
     "fonte": "English – The Conversation",
-    "autore": "Trevor Mazzucchelli, Associate Professor of Clinical Psychology, Curtin University",
-    "link": "https://theconversation.com/ever-wondered-am-i-a-good-parent-here-are-3-questions-to-ask-instead-298115"
+    "autore": "Katy Kerrane, Senior Lecturer in Marketing, University of Liverpool",
+    "link": "https://theconversation.com/tis-the-season-to-be-ready-why-christmas-is-britains-biggest-prepping-exercise-298389"
   },
   {
-    "titolo": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
-    "data": "2026-12-20T19:08:14Z",
+    "titolo": "Three decades after the end of civil war, peace and prosperity elude Guatemalans",
+    "data": "2026-12-21T12:38:26Z",
     "fonte": "English – The Conversation",
-    "autore": "Lauren Samuelsson, Associate Lecturer in History, University of Wollongong",
-    "link": "https://theconversation.com/influencer-nara-smith-says-shes-not-a-tradwife-does-her-cookbook-homemade-prove-her-case-296513"
+    "autore": "W. George Lovell, Professor, Department of Geography and Planning, Queen's University, Ontario",
+    "link": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936"
   },
   {
-    "titolo": "Detox diets and foods might feel like they’re doing us good, but what does the science say?",
-    "data": "2026-12-20T19:08:00Z",
+    "titolo": "Genes might determine which diet is best for your brain",
+    "data": "2026-12-21T10:44:44Z",
     "fonte": "English – The Conversation",
-    "autore": "Evangeline Mantzioris, Program Director of Nutrition and Food Sciences, Accredited Practising Dietitian, Adelaide University",
-    "link": "https://theconversation.com/detox-diets-and-foods-might-feel-like-theyre-doing-us-good-but-what-does-the-science-say-291273"
+    "autore": "Jakob Norgren, PhD, Postdoctoral Researcher",
+    "link": "https://theconversation.com/genes-might-determine-which-diet-is-best-for-your-brain-299142"
   },
   {
-    "titolo": "Locks, security systems, weapons? How to make your home safer",
-    "data": "2026-12-20T19:07:12Z",
+    "titolo": "Are these four popular new year resolutions good for the planet? An expert worked it out",
+    "data": "2026-12-21T10:42:37Z",
     "fonte": "English – The Conversation",
-    "autore": "Natalie Gately, Associate Professor, Edith Cowan University",
-    "link": "https://theconversation.com/locks-security-systems-weapons-how-to-make-your-home-safer-291770"
+    "autore": "Stuart Walker, Research Fellow in Sustainabilty Assessment, University of Sheffield",
+    "link": "https://theconversation.com/are-these-four-popular-new-year-resolutions-good-for-the-planet-an-expert-worked-it-out-297766"
   },
   {
-    "titolo": "A Beetaloo gas pipeline from the NT to eastern Australia will be costly. It needs more scrutiny",
-    "data": "2026-12-20T19:06:52Z",
+    "titolo": "The NHS faces a winter crisis — so why does A&E demand fall on Christmas Day?",
+    "data": "2026-12-21T10:42:06Z",
     "fonte": "English – The Conversation",
-    "autore": "Kevin Morrison, Industry Fellow, Institute for Sustainable Futures, University of Technology Sydney",
-    "link": "https://theconversation.com/a-beetaloo-gas-pipeline-from-the-nt-to-eastern-australia-will-be-costly-it-needs-more-scrutiny-298979"
+    "autore": "Joan Madia, Lecturer in Health Economics, King's College London",
+    "link": "https://theconversation.com/the-nhs-faces-a-winter-crisis-so-why-does-aande-demand-fall-on-christmas-day-298680"
   },
   {
-    "titolo": "More Australians say they can’t afford to give to charity. Yet money isn’t the only way to help",
-    "data": "2026-12-20T19:06:37Z",
+    "titolo": "Europe is failing in its bid for independence from US",
+    "data": "2026-12-21T10:40:07Z",
     "fonte": "English – The Conversation",
-    "autore": "Aimee E. Smith, Research Fellow in the Gradel Institute of Charity, University of Oxford; The University of Queensland",
-    "link": "https://theconversation.com/more-australians-say-they-cant-afford-to-give-to-charity-yet-money-isnt-the-only-way-to-help-298593"
+    "autore": "Samuel Rogers, Marie Skłodowska-Curie Postdoctoral Fellow (ERA), Prague University of Economics and Business; The Open University",
+    "link": "https://theconversation.com/europe-is-failing-in-its-bid-for-independence-from-us-298896"
   },
   {
-    "titolo": "From ‘men’s rights’ to murder, the family court has been politicised for half a century",
-    "data": "2026-12-20T19:06:25Z",
+    "titolo": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside",
+    "data": "2026-12-21T10:38:55Z",
     "fonte": "English – The Conversation",
-    "autore": "Rachael Field, Professor of Law, Bond University",
-    "link": "https://theconversation.com/from-mens-rights-to-murder-the-family-court-has-been-politicised-for-half-a-century-288613"
+    "autore": "Jack Shelbourn, Senior Lecturer and Director of Photography, University of Lincoln",
+    "link": "https://theconversation.com/david-attenborough-is-on-the-cover-of-the-bbc-white-paper-but-climate-change-isnt-inside-299410"
   },
   {
-    "titolo": "What’s at stake amid the controversy at Canada’s human rights museum — truth, memory and the right to tell one’s story",
-    "data": "2026-12-20T17:18:03Z",
+    "titolo": "Four ways to make Christmas more welcoming for autistic people",
+    "data": "2026-12-21T10:38:33Z",
     "fonte": "English – The Conversation",
-    "autore": "Adam Muller, Professor, Peace and Conflict Studies, University of Manitoba",
-    "link": "https://theconversation.com/whats-at-stake-amid-the-controversy-at-canadas-human-rights-museum-truth-memory-and-the-right-to-tell-ones-story-299064"
+    "autore": "Chris Knifton, Associate Professor, Neurocognitive and Neurodevelopmental Education, De Montfort University",
+    "link": "https://theconversation.com/four-ways-to-make-christmas-more-welcoming-for-autistic-people-299328"
   },
   {
-    "titolo": "Body-positive advertising works for women. But how do men respond?",
-    "data": "2026-12-20T16:32:05Z",
+    "titolo": "22 years after the Aceh tsunami: What 7 resettlement villages reveal about recovery",
+    "data": "2026-12-21T09:11:04Z",
     "fonte": "English – The Conversation",
-    "autore": "Bianca Grohmann, Professor, Concordia University Research Chair in Consumer Psychology of Gender, Concordia University",
-    "link": "https://theconversation.com/body-positive-advertising-works-for-women-but-how-do-men-respond-298331"
+    "autore": "Azlan Shah, Lecturer in Architecture, Universitas Islam Negeri Ar-Raniry",
+    "link": "https://theconversation.com/22-years-after-the-aceh-tsunami-what-7-resettlement-villages-reveal-about-recovery-299376"
   },
   {
     "titolo": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
