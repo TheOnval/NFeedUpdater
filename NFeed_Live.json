@@ -140,18 +140,18 @@
     "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003987"
   },
   {
-    "titolo": "Environmental dynamics shape human learning",
-    "data": "Mon, 21 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "cedric.foucault@gmail.com (Lilian Aline Weber)",
-    "link": "https://elifesciences.org/articles/110137"
-  },
-  {
     "titolo": "Neural representations supporting reuse of abstract structural knowledge in humans",
     "data": "Mon, 21 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
     "autore": "lennart.luettgau@gmail.com (Zeb Kurth-Nelson)",
     "link": "https://elifesciences.org/articles/107162"
+  },
+  {
+    "titolo": "Environmental dynamics shape human learning",
+    "data": "Mon, 21 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "cedric.foucault@gmail.com (Lilian Aline Weber)",
+    "link": "https://elifesciences.org/articles/110137"
   },
   {
     "titolo": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex",
@@ -280,146 +280,6 @@
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
   },
   {
-    "titolo": "Consilient persona induction from observed behaviour for user simulation by language models",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus",
-    "link": "https://arxiv.org/abs/2612.29581"
-  },
-  {
-    "titolo": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions",
-    "link": "https://arxiv.org/abs/2612.29645"
-  },
-  {
-    "titolo": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "T. J. Barton",
-    "link": "https://arxiv.org/abs/2612.29654"
-  },
-  {
-    "titolo": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Elijah N. Boardman",
-    "link": "https://arxiv.org/abs/2612.29685"
-  },
-  {
-    "titolo": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom",
-    "link": "https://arxiv.org/abs/2612.29693"
-  },
-  {
-    "titolo": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Ricardo Santana, Ekaterina Torubarova, Julia Udden, Andre Pereira",
-    "link": "https://arxiv.org/abs/2612.29697"
-  },
-  {
-    "titolo": "Encoding Move Recommendations using Hanabi Hints",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Yongtai Wan",
-    "link": "https://arxiv.org/abs/2612.29698"
-  },
-  {
-    "titolo": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Pascal Nsunba Kanuayi, Jean Frederic Isingizwe Nturambirwe, Clement Nthambazale Nyirenda",
-    "link": "https://arxiv.org/abs/2612.29743"
-  },
-  {
-    "titolo": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
-    "link": "https://arxiv.org/abs/2612.29747"
-  },
-  {
-    "titolo": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-    "data": "Mon, 21 Dec 2026 00:00:00 -0500",
-    "fonte": "cs.AI updates on arXiv.org",
-    "autore": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
-    "link": "https://arxiv.org/abs/2612.29759"
-  },
-  {
-    "titolo": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
-    "data": "2026-09-29T09:29:17Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Demian Wassermann",
-    "link": "https://arxiv.org/abs/2611.06934v2"
-  },
-  {
-    "titolo": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
-    "data": "2026-12-18T09:37:57Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Lionel Naccache",
-    "link": "https://arxiv.org/abs/2612.30393v1"
-  },
-  {
-    "titolo": "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation",
-    "data": "2026-12-18T00:43:14Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Dmitri B. Chklovskii",
-    "link": "https://arxiv.org/abs/2612.29830v1"
-  },
-  {
-    "titolo": "Across-Brain Rhythms",
-    "data": "2026-12-17T20:57:14Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Leonhard Schilbach",
-    "link": "https://arxiv.org/abs/2612.29661v1"
-  },
-  {
-    "titolo": "Dynamical mechanisms of flexible phase-locking in cortical theta oscillators",
-    "data": "2026-05-08T17:05:09Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Benjamin R. Pittman-Polletta",
-    "link": "https://arxiv.org/abs/2605.08014v2"
-  },
-  {
-    "titolo": "Which Stimuli to Scan? Small Image-Set Selection for Image-to-fmri Encoder Training",
-    "data": "2026-12-17T19:34:21Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Michal Irani",
-    "link": "https://arxiv.org/abs/2612.29576v1"
-  },
-  {
-    "titolo": "Hierarchical organization of critical brain dynamics",
-    "data": "2026-04-23T16:24:15Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Mauro Copelli",
-    "link": "https://arxiv.org/abs/2604.21832v2"
-  },
-  {
-    "titolo": "Travelling waves modulated by slow ionic channel activity in spiking networks of integrate-and-fire neurons",
-    "data": "2025-11-07T13:30:51Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Kyle C. A. Wedgwood",
-    "link": "https://arxiv.org/abs/2511.05232v2"
-  },
-  {
-    "titolo": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
-    "data": "2026-12-17T12:09:11Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Yuval Tamir",
-    "link": "https://arxiv.org/abs/2612.28496v1"
-  },
-  {
-    "titolo": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
-    "data": "2026-12-17T10:11:32Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "George K. Matsopoulos",
-    "link": "https://arxiv.org/abs/2612.28320v1"
-  },
-  {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
     "data": "2026-09-02T22:13:24Z",
     "fonte": "arXiv Query: search_query=au:\"Bengio Y\"&id_list=&start=0&max_results=100",
@@ -511,6 +371,13 @@
     "link": "https://arxiv.org/abs/1803.06969v2"
   },
   {
+    "titolo": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+    "data": "Mon, 21 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+  },
+  {
     "titolo": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
     "data": "Mon, 21 Dec 2026 12:00:00 +0000",
     "fonte": "UN News - Global perspective Human stories",
@@ -572,13 +439,6 @@
     "fonte": "UN News - Global perspective Human stories",
     "autore": "Anonimo",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169035"
-  },
-  {
-    "titolo": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-    "data": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169034"
   },
   {
     "titolo": "The Benefits of Offshoring Without Outsourcing",
@@ -1001,6 +861,13 @@
     "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501"
   },
   {
+    "titolo": "Americans can freeze credit files indefinitely to ward off hackers. Why can’t Australians?",
+    "data": "2026-12-22T05:28:52Z",
+    "fonte": "Home – The Conversation",
+    "autore": "Ushi Ghoorah, Senior Lecturer, School of Business, Western Sydney University",
+    "link": "https://theconversation.com/americans-can-freeze-credit-files-indefinitely-to-ward-off-hackers-why-cant-australians-299190"
+  },
+  {
     "titolo": "Kiwis in space: is it time New Zealand had its own astronauts?",
     "data": "2026-12-21T19:12:04Z",
     "fonte": "Home – The Conversation",
@@ -1062,13 +929,6 @@
     "fonte": "Home – The Conversation",
     "autore": "Trevor Mazzucchelli, Associate Professor of Clinical Psychology, Curtin University",
     "link": "https://theconversation.com/ever-wondered-am-i-a-good-parent-here-are-3-questions-to-ask-instead-298115"
-  },
-  {
-    "titolo": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
-    "data": "2026-12-20T19:08:14Z",
-    "fonte": "Home – The Conversation",
-    "autore": "Lauren Samuelsson, Associate Lecturer in History, University of Wollongong",
-    "link": "https://theconversation.com/influencer-nara-smith-says-shes-not-a-tradwife-does-her-cookbook-homemade-prove-her-case-296513"
   },
   {
     "titolo": "Electroconvulsive therapy for under-18s – new research",
