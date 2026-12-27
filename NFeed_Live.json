@@ -441,6 +441,20 @@
     "link": "https://arxiv.org/abs/1803.06969v2"
   },
   {
+    "titolo": "Escalating violence forces thousands to flee in Sudan",
+    "data": "Sun, 27 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+  },
+  {
+    "titolo": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+    "data": "Sun, 27 Dec 2026 12:00:00 +0000",
+    "fonte": "UN News - Global perspective Human stories",
+    "autore": "Anonimo",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169072"
+  },
+  {
     "titolo": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
     "data": "Sat, 26 Dec 2026 12:00:00 +0000",
     "fonte": "UN News - Global perspective Human stories",
@@ -495,20 +509,6 @@
     "fonte": "UN News - Global perspective Human stories",
     "autore": "Anonimo",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169069"
-  },
-  {
-    "titolo": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "data": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169066"
-  },
-  {
-    "titolo": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-    "data": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "fonte": "UN News - Global perspective Human stories",
-    "autore": "Anonimo",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169065"
   },
   {
     "titolo": "The Defiant Hope at the Heart of Christmas",
@@ -721,6 +721,13 @@
     "link": "https://theconversation.com/what-fashion-and-photography-can-tell-us-about-womens-lives-in-colonial-south-australia-298476"
   },
   {
+    "titolo": "Swimming with kids this summer? Five myths around water safety",
+    "data": "2026-12-27T18:42:31Z",
+    "fonte": "Education – The Conversation",
+    "autore": "Amy Peden, NHMRC Research Fellow, School of Population Health and Co-founder UNSW Beach Safety Research Group, UNSW",
+    "link": "https://theconversation.com/swimming-with-kids-this-summer-five-myths-around-water-safety-298717"
+  },
+  {
     "titolo": "Ho ho help. How to get through family Christmas gatherings without conflict",
     "data": "2026-12-23T19:11:14Z",
     "fonte": "Education – The Conversation",
@@ -784,11 +791,11 @@
     "link": "https://theconversation.com/its-not-fair-how-to-respond-to-your-childs-meltdown-in-public-297492"
   },
   {
-    "titolo": "Are you disappointed by your ATAR? A psychologist explains what can help",
-    "data": "2026-12-09T18:23:02Z",
-    "fonte": "Education – The Conversation",
-    "autore": "Madeleine Fraser, Associate Professor in Clinical Psychology, Australian Catholic University",
-    "link": "https://theconversation.com/are-you-disappointed-by-your-atar-a-psychologist-explains-what-can-help-298138"
+    "titolo": "The ugly duckling of renewable energy can generate electricity – and save our beaches",
+    "data": "2026-12-27T18:42:07Z",
+    "fonte": "Environment + Energy – The Conversation",
+    "autore": "Richard Manasseh, Professor, Fluid Dynamics, Swinburne University of Technology",
+    "link": "https://theconversation.com/the-ugly-duckling-of-renewable-energy-can-generate-electricity-and-save-our-beaches-296480"
   },
   {
     "titolo": "Building design affects our mood and energy – what architecture can learn from brain science",
@@ -852,13 +859,6 @@
     "fonte": "Environment + Energy – The Conversation",
     "autore": "Zahra Shahhoseini, Lecturer in  Disaster Resilience Infrastructure, RMIT University",
     "link": "https://theconversation.com/an-el-nino-summer-can-bring-extreme-heat-fires-and-energy-outages-are-you-prepared-297239"
-  },
-  {
-    "titolo": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
-    "data": "2026-12-16T00:00:19Z",
-    "fonte": "Environment + Energy – The Conversation",
-    "autore": "Yiwen Chen, PhD Candidate, Fenner School of Environment and Society, Australian National University",
-    "link": "https://theconversation.com/wetlands-in-the-murray-darling-basin-arent-getting-enough-water-new-research-298854"
   },
   {
     "titolo": "The incoming gender equity policy that may change Aussie sport",
@@ -1351,6 +1351,55 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
+    "titolo": "Negging, peacocking and the pickup artists who helped build the manosphere",
+    "data": "2026-12-27T18:43:28Z",
+    "fonte": "English – The Conversation",
+    "autore": "Isabella Podwinski, Social Media Producer, The Conversation",
+    "link": "https://theconversation.com/negging-peacocking-and-the-pickup-artists-who-helped-build-the-manosphere-297877"
+  },
+  {
+    "titolo": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
+    "data": "2026-12-27T18:43:11Z",
+    "fonte": "English – The Conversation",
+    "autore": "Milad Haghani, Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne",
+    "link": "https://theconversation.com/china-is-leading-the-way-on-electric-trucks-reducing-its-reliance-on-diesel-what-can-we-learn-293940"
+  },
+  {
+    "titolo": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
+    "data": "2026-12-27T18:42:52Z",
+    "fonte": "English – The Conversation",
+    "autore": "Lily O'Hara, Senior Lecturer in Public Health, Griffith University",
+    "link": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368"
+  },
+  {
+    "titolo": "Swimming with kids this summer? Five myths around water safety",
+    "data": "2026-12-27T18:42:31Z",
+    "fonte": "English – The Conversation",
+    "autore": "Amy Peden, NHMRC Research Fellow, School of Population Health and Co-founder UNSW Beach Safety Research Group, UNSW",
+    "link": "https://theconversation.com/swimming-with-kids-this-summer-five-myths-around-water-safety-298717"
+  },
+  {
+    "titolo": "The ugly duckling of renewable energy can generate electricity – and save our beaches",
+    "data": "2026-12-27T18:42:07Z",
+    "fonte": "English – The Conversation",
+    "autore": "Richard Manasseh, Professor, Fluid Dynamics, Swinburne University of Technology",
+    "link": "https://theconversation.com/the-ugly-duckling-of-renewable-energy-can-generate-electricity-and-save-our-beaches-296480"
+  },
+  {
+    "titolo": "Indigenous rangers and scientists have joined forces to care for a vast patch of Sea Country",
+    "data": "2026-12-27T18:41:48Z",
+    "fonte": "English – The Conversation",
+    "autore": "Vanessa Pirotta, Whale Scientist and Lecturer, Faculty of Science and Engineering, Macquarie University",
+    "link": "https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923"
+  },
+  {
+    "titolo": "‘Am I a psychopath? Yes’: Patricia Highsmith toyed with murder in life, but committed it on the page",
+    "data": "2026-12-27T18:41:26Z",
+    "fonte": "English – The Conversation",
+    "autore": "Kate Cantrell, Senior Lecturer in Humanities, University of Southern Queensland",
+    "link": "https://theconversation.com/am-i-a-psychopath-yes-patricia-highsmith-toyed-with-murder-in-life-but-committed-it-on-the-page-295972"
+  },
+  {
     "titolo": "2026 the deadliest year for Russian soldiers but Ukrainian civilians are paying a heavy price",
     "data": "2026-12-27T08:12:54Z",
     "fonte": "English – The Conversation",
@@ -1370,55 +1419,6 @@
     "fonte": "English – The Conversation",
     "autore": "Alex Brown, Associate Professor of Medieval History, Durham University",
     "link": "https://theconversation.com/the-history-of-eating-humble-pie-nothing-got-thrown-away-after-a-medieval-christmas-feast-296631"
-  },
-  {
-    "titolo": "Cold water swimming while pregnant: what the limited research says",
-    "data": "2026-12-27T08:10:52Z",
-    "fonte": "English – The Conversation",
-    "autore": "Laura Stedman, Midwifery Lecturer and PhD Candidate, Bournemouth University",
-    "link": "https://theconversation.com/cold-water-swimming-while-pregnant-what-the-limited-research-says-298521"
-  },
-  {
-    "titolo": "You Can See Everything: why cinema needs to embrace a little uncertainty in 2027",
-    "data": "2026-12-27T08:08:56Z",
-    "fonte": "English – The Conversation",
-    "autore": "Nathan Abrams, Professor of Film Studies, Bangor University",
-    "link": "https://theconversation.com/you-can-see-everything-why-cinema-needs-to-embrace-a-little-uncertainty-in-2027-298524"
-  },
-  {
-    "titolo": "Stressed adults are turning to toys – here’s the type of play that actually helps, according to research",
-    "data": "2026-12-27T08:08:40Z",
-    "fonte": "English – The Conversation",
-    "autore": "Marcus Odair, Director of Design, Arts and Creative Practice Knowledge Exchange and Research institute, Kingston University",
-    "link": "https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667"
-  },
-  {
-    "titolo": "The rare angels hiding on the seabeds of Lanzarote",
-    "data": "2026-12-27T08:08:36Z",
-    "fonte": "English – The Conversation",
-    "autore": "Nicholas Ray, Doctoral Programmes Manager and Researcher in Aquatic Ecology, Nottingham Trent University",
-    "link": "https://theconversation.com/the-rare-angels-hiding-on-the-seabeds-of-lanzarote-298672"
-  },
-  {
-    "titolo": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
-    "data": "2026-12-25T04:45:04Z",
-    "fonte": "English – The Conversation",
-    "autore": "Bassey Ekpenyong Bassey, Lecturer, Department of Performing Arts, Akwa Ibom State University",
-    "link": "https://theconversation.com/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-298512"
-  },
-  {
-    "titolo": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
-    "data": "2026-12-24T20:02:31Z",
-    "fonte": "English – The Conversation",
-    "autore": "Nathan Kilah, Associate Professor in Chemistry and Associate Head Learning and Teaching, University of Tasmania",
-    "link": "https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875"
-  },
-  {
-    "titolo": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
-    "data": "2026-12-24T20:02:17Z",
-    "fonte": "English – The Conversation",
-    "autore": "Philip C. Almond, Emeritus Professor in the History of Religious Thought, The University of Queensland",
-    "link": "https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008"
   },
   {
     "titolo": "Wallabies en Indonésie : pourquoi des humains les ont-ils transportés par mer il y a 42 000 ans ?",
