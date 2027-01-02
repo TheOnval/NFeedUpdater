@@ -147,11 +147,11 @@
     "link": "https://elifesciences.org/articles/113705"
   },
   {
-    "titolo": "A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field",
+    "titolo": "Assessing the replicability of scientific claims in <i>Drosophila</i> immunity through an analysis of 400 publications",
     "data": "Tue, 29 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "jo.lemaitresamra@gmail.com (Sveta Chakrabarti)",
-    "link": "https://elifesciences.org/articles/108403"
+    "autore": "bruno.lemaitre@epfl.ch (Zhonggeng Liu)",
+    "link": "https://elifesciences.org/articles/108404"
   },
   {
     "titolo": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
@@ -161,11 +161,11 @@
     "link": "https://elifesciences.org/articles/114117"
   },
   {
-    "titolo": "Assessing the replicability of scientific claims in <i>Drosophila</i> immunity through an analysis of 400 publications",
+    "titolo": "A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field",
     "data": "Tue, 29 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "bruno.lemaitre@epfl.ch (Zhonggeng Liu)",
-    "link": "https://elifesciences.org/articles/108404"
+    "autore": "jo.lemaitresamra@gmail.com (Sveta Chakrabarti)",
+    "link": "https://elifesciences.org/articles/108403"
   },
   {
     "titolo": "The Digital Botanical Gardens Initiative",
@@ -182,6 +182,13 @@
     "link": "https://elifesciences.org/articles/114123"
   },
   {
+    "titolo": "Fast-ripples are emergent properties of neuronal networks",
+    "data": "Wed, 23 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "d.bush@ucl.ac.uk (Yichen Qiu)",
+    "link": "https://elifesciences.org/articles/110803"
+  },
+  {
     "titolo": "How Occam’s razor guides human decision-making",
     "data": "Wed, 23 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -194,13 +201,6 @@
     "fonte": "eLife: latest articles",
     "autore": "thomas.melia@yale.edu (Yumei Wu)",
     "link": "https://elifesciences.org/articles/107316"
-  },
-  {
-    "titolo": "Fast-ripples are emergent properties of neuronal networks",
-    "data": "Wed, 23 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "d.bush@ucl.ac.uk (Yichen Qiu)",
-    "link": "https://elifesciences.org/articles/110803"
   },
   {
     "titolo": "Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli",
@@ -280,74 +280,74 @@
     "link": "http://pubmedsearches.blogspot.com/2025/01/united-kingdom-keywords-for-embase.html"
   },
   {
-    "titolo": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
-    "data": "2026-12-31T16:41:02Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Frank E. Bobe",
-    "link": "https://arxiv.org/abs/2612.50854v1"
+    "titolo": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Shih-Hsuan Chiu, Ming-Syan Chen",
+    "link": "https://arxiv.org/abs/2612.49216"
   },
   {
-    "titolo": "Reusable skills for EEG analysis with AI agents",
-    "data": "2026-12-31T16:02:02Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Dengzhe Hou",
-    "link": "https://arxiv.org/abs/2612.50781v1"
+    "titolo": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Mir Arshad Ali Talpur",
+    "link": "https://arxiv.org/abs/2612.49247"
   },
   {
-    "titolo": "Stiffness and sloppiness in simple information theoretic optimization problems",
-    "data": "2026-12-31T13:56:48Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Stephanie E. Palmer",
-    "link": "https://arxiv.org/abs/2612.50521v1"
+    "titolo": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi",
+    "link": "https://arxiv.org/abs/2612.49257"
   },
   {
-    "titolo": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
-    "data": "2026-12-31T02:53:00Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Miguel P. Eckstein",
-    "link": "https://arxiv.org/abs/2612.49638v1"
+    "titolo": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Jaeseok Kim, Anand Kumar Mishra",
+    "link": "https://arxiv.org/abs/2612.49295"
   },
   {
-    "titolo": "A single inference process underlies the behavior and neural circuits of working memory",
-    "data": "2026-11-17T01:29:43Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Ilker Yildirim",
-    "link": "https://arxiv.org/abs/2611.22054v2"
+    "titolo": "On the reliability of introspective self-reports in language models",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Lucky Adoh",
+    "link": "https://arxiv.org/abs/2612.49305"
   },
   {
-    "titolo": "Fast weight programming and linear transformers: from machine learning to neurobiology",
-    "data": "2025-08-11T19:50:03Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Samuel J. Gershman",
-    "link": "https://arxiv.org/abs/2508.08435v7"
+    "titolo": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
+    "link": "https://arxiv.org/abs/2612.49306"
   },
   {
-    "titolo": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-    "data": "2026-12-30T18:59:37Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Andrew F. Luo",
-    "link": "https://arxiv.org/abs/2612.49156v1"
+    "titolo": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "David S. Warren, Joost Vennekens, Simon Vandevelde, Yanhong A. Liu",
+    "link": "https://arxiv.org/abs/2612.49312"
   },
   {
-    "titolo": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
-    "data": "2026-12-30T16:13:58Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Tal Golan",
-    "link": "https://arxiv.org/abs/2612.48753v1"
+    "titolo": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Agastya Seth, Yash Tomar, Sehej Jain",
+    "link": "https://arxiv.org/abs/2612.49335"
   },
   {
-    "titolo": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
-    "data": "2026-12-30T11:44:42Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Ioannis Iossifidis",
-    "link": "https://arxiv.org/abs/2612.48288v1"
+    "titolo": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Caio Theodoro, Jo\\~ao Vitor Basso Sberse, Matheus Theodoro",
+    "link": "https://arxiv.org/abs/2612.49351"
   },
   {
-    "titolo": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
-    "data": "2026-10-26T18:59:54Z",
-    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
-    "autore": "Ivan J. Tashev",
-    "link": "https://arxiv.org/abs/2610.36159v2"
+    "titolo": "Discovering Covert Group-Conditional Behavior in LLMs",
+    "data": "Sat, 02 Jan 2027 00:00:00 -0500",
+    "fonte": "cs.AI updates on arXiv.org",
+    "autore": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
+    "link": "https://arxiv.org/abs/2612.49353"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
