@@ -147,11 +147,11 @@
     "link": "https://elifesciences.org/articles/113705"
   },
   {
-    "titolo": "Assessing the replicability of scientific claims in <i>Drosophila</i> immunity through an analysis of 400 publications",
+    "titolo": "A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field",
     "data": "Tue, 29 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "bruno.lemaitre@epfl.ch (Zhonggeng Liu)",
-    "link": "https://elifesciences.org/articles/108404"
+    "autore": "jo.lemaitresamra@gmail.com (Sveta Chakrabarti)",
+    "link": "https://elifesciences.org/articles/108403"
   },
   {
     "titolo": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
@@ -161,11 +161,11 @@
     "link": "https://elifesciences.org/articles/114117"
   },
   {
-    "titolo": "A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field",
+    "titolo": "Assessing the replicability of scientific claims in <i>Drosophila</i> immunity through an analysis of 400 publications",
     "data": "Tue, 29 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
-    "autore": "jo.lemaitresamra@gmail.com (Sveta Chakrabarti)",
-    "link": "https://elifesciences.org/articles/108403"
+    "autore": "bruno.lemaitre@epfl.ch (Zhonggeng Liu)",
+    "link": "https://elifesciences.org/articles/108404"
   },
   {
     "titolo": "The Digital Botanical Gardens Initiative",
@@ -182,13 +182,6 @@
     "link": "https://elifesciences.org/articles/114123"
   },
   {
-    "titolo": "Fast-ripples are emergent properties of neuronal networks",
-    "data": "Wed, 23 Dec 2026 00:00:00 +0000",
-    "fonte": "eLife: latest articles",
-    "autore": "d.bush@ucl.ac.uk (Yichen Qiu)",
-    "link": "https://elifesciences.org/articles/110803"
-  },
-  {
     "titolo": "How Occam’s razor guides human decision-making",
     "data": "Wed, 23 Dec 2026 00:00:00 +0000",
     "fonte": "eLife: latest articles",
@@ -201,6 +194,13 @@
     "fonte": "eLife: latest articles",
     "autore": "thomas.melia@yale.edu (Yumei Wu)",
     "link": "https://elifesciences.org/articles/107316"
+  },
+  {
+    "titolo": "Fast-ripples are emergent properties of neuronal networks",
+    "data": "Wed, 23 Dec 2026 00:00:00 +0000",
+    "fonte": "eLife: latest articles",
+    "autore": "d.bush@ucl.ac.uk (Yichen Qiu)",
+    "link": "https://elifesciences.org/articles/110803"
   },
   {
     "titolo": "Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli",
@@ -348,6 +348,76 @@
     "fonte": "cs.AI updates on arXiv.org",
     "autore": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
     "link": "https://arxiv.org/abs/2612.49353"
+  },
+  {
+    "titolo": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+    "data": "2026-12-31T16:41:02Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Frank E. Bobe",
+    "link": "https://arxiv.org/abs/2612.50854v1"
+  },
+  {
+    "titolo": "Reusable skills for EEG analysis with AI agents",
+    "data": "2026-12-31T16:02:02Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Dengzhe Hou",
+    "link": "https://arxiv.org/abs/2612.50781v1"
+  },
+  {
+    "titolo": "Stiffness and sloppiness in simple information theoretic optimization problems",
+    "data": "2026-12-31T13:56:48Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Stephanie E. Palmer",
+    "link": "https://arxiv.org/abs/2612.50521v1"
+  },
+  {
+    "titolo": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+    "data": "2026-12-31T02:53:00Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Miguel P. Eckstein",
+    "link": "https://arxiv.org/abs/2612.49638v1"
+  },
+  {
+    "titolo": "A single inference process underlies the behavior and neural circuits of working memory",
+    "data": "2026-11-17T01:29:43Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Ilker Yildirim",
+    "link": "https://arxiv.org/abs/2611.22054v2"
+  },
+  {
+    "titolo": "Fast weight programming and linear transformers: from machine learning to neurobiology",
+    "data": "2025-08-11T19:50:03Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Samuel J. Gershman",
+    "link": "https://arxiv.org/abs/2508.08435v7"
+  },
+  {
+    "titolo": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+    "data": "2026-12-30T18:59:37Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Andrew F. Luo",
+    "link": "https://arxiv.org/abs/2612.49156v1"
+  },
+  {
+    "titolo": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+    "data": "2026-12-30T16:13:58Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Tal Golan",
+    "link": "https://arxiv.org/abs/2612.48753v1"
+  },
+  {
+    "titolo": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
+    "data": "2026-12-30T11:44:42Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Ioannis Iossifidis",
+    "link": "https://arxiv.org/abs/2612.48288v1"
+  },
+  {
+    "titolo": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
+    "data": "2026-10-26T18:59:54Z",
+    "fonte": "arXiv Query: search_query=all:q-bio.NC&id_list=&start=0&max_results=100",
+    "autore": "Ivan J. Tashev",
+    "link": "https://arxiv.org/abs/2610.36159v2"
   },
   {
     "titolo": "Reducing Catastrophic Risk from AI with Systematic Monitoring and Evaluation of Rogue AI Progression",
@@ -1351,6 +1421,13 @@
     "link": "https://theconversation.com/is-childproofing-the-internet-constitutional-a-tech-law-expert-draws-out-the-issues-240430"
   },
   {
+    "titolo": "US and Israel strikes on Iran mean the war will go on for a long time, and at great cost",
+    "data": "2027-01-02T07:14:39Z",
+    "fonte": "English – The Conversation",
+    "autore": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
+    "link": "https://theconversation.com/us-and-israel-strikes-on-iran-mean-the-war-will-go-on-for-a-long-time-and-at-great-cost-299714"
+  },
+  {
     "titolo": "Lagos and Nairobi are emerging fashion cities. Where do designers find their inspiration?",
     "data": "2027-01-01T06:51:10Z",
     "fonte": "English – The Conversation",
@@ -1412,13 +1489,6 @@
     "fonte": "English – The Conversation",
     "autore": "Lokesh Joshi, Stokes Professor of Glycosciences, University of Galway",
     "link": "https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883"
-  },
-  {
-    "titolo": "Ten books experts think will get you reading in 2027",
-    "data": "2026-12-31T10:20:36Z",
-    "fonte": "English – The Conversation",
-    "autore": "Thomas Caffrey, Assistant professor in the School of English, Dublin City University",
-    "link": "https://theconversation.com/ten-books-experts-think-will-get-you-reading-in-2027-297082"
   },
   {
     "titolo": "Les bébés humains apprennent (toujours) mieux le langage que les modèles d’IA",
